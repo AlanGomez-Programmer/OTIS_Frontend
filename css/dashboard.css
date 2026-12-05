@@ -526,3 +526,48 @@ select{
 
     cursor:pointer;
 }
+
+.search-bar{
+
+    display:flex;
+
+    gap:15px;
+
+    padding:25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.search-bar input{
+
+    flex:1;
+}
+
+.ticket-row{
+
+    display:grid;
+
+    grid-template-columns:3fr 1fr 1fr 1fr;
+
+    align-items:center;
+
+    padding:20px 25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.ticket-info p{
+
+    margin-top:8px;
+
+    color:#64748b;
+}
+
+.ticket-row a{
+
+    color:#3156d3;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
