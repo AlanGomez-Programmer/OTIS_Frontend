@@ -1,76 +1,74 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OTIS - Mesa de Ayuda</title>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
 
-    <link rel="stylesheet" href="./css/style.css">
-</head>
-<body>
+body{
+    background:#f3f5fb;
+    color:#172b4d;
+}
 
-    <header>
-        <div class="logo">
-            OTIS
-        </div>
+.header{
+    background:#fff;
 
-        <nav>
-            <a href="login.html">Iniciar Sesión</a>
-            <a href="registro.html">Registrarse</a>
-        </nav>
-    </header>
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
 
-    <main>
+    padding:25px 80px;
 
-        <section class="hero">
+    border-bottom:1px solid #e5e7eb;
+}
 
-            <div class="hero-text">
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
 
-                <span>MESA DE AYUDA TECNOLÓGICA</span>
+.logo-icon{
+    width:45px;
+    height:45px;
 
-                <h1>
-                    Sistema de Gestión de Tickets y
-                    Soporte Tecnológico
-                </h1>
+    background:#2f56d6;
 
-                <p>
-                    Reporta incidencias, sigue el avance de tus solicitudes y
-                    comunícate con el equipo de soporte desde un solo lugar.
-                </p>
+    border-radius:10px;
 
-                <div class="botones">
-                    <a href="login.html">
-                        Iniciar Sesión
-                    </a>
+    display:flex;
+    justify-content:center;
+    align-items:center;
 
-                    <a href="registro.html">
-                        Registrarse
-                    </a>
-                </div>
+    color:white;
+}
 
-            </div>
+.header-buttons{
+    display:flex;
+    gap:15px;
+}
 
-            <div class="hero-preview">
+.btn-primario{
+    background:#2f56d6;
+    color:white;
 
-                <h3>Mis Tickets</h3>
+    text-decoration:none;
 
-                <div>
-                    OT-0241 - Acceso VPN
-                </div>
+    padding:12px 20px;
 
-                <div>
-                    OT-0238 - Error de correo
-                </div>
+    border-radius:10px;
+}
 
-                <div>
-                    OT-0229 - Instalar software
-                </div>
+.btn-secundario{
+    background:white;
 
-            </div>
+    border:1px solid #d7dde5;
 
-        </section>
+    color:#172b4d;
 
-    </main>
+    text-decoration:none;
 
-</body>
-</html>
+    padding:12px 20px;
+
+    border-radius:10px;
+}
