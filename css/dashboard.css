@@ -179,3 +179,128 @@ nav a.active{
 
     color:#64748b;
 }
+
+.page-header{
+    padding:30px;
+}
+
+.page-header h1{
+    font-size:52px;
+    color:#1a2942;
+}
+
+.page-header p{
+    margin-top:10px;
+    color:#64748b;
+}
+
+.ticket-layout{
+    display:grid;
+    grid-template-columns:3fr 1fr;
+    gap:25px;
+
+    padding:0 30px 30px 30px;
+}
+
+.form-card{
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    border:1px solid #e5e7eb;
+}
+
+input,
+textarea,
+select{
+
+    width:100%;
+
+    padding:14px;
+
+    border:1px solid #d7dde5;
+
+    border-radius:10px;
+
+    margin-top:8px;
+
+    margin-bottom:20px;
+
+    font-size:14px;
+}
+
+.form-row{
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:20px;
+}
+
+.ticket-info{
+
+    background:#eef4ff;
+
+    border:1px solid #dbe8ff;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    height:fit-content;
+}
+
+.ticket-info ul{
+
+    margin-top:15px;
+
+    padding-left:20px;
+}
+
+.ticket-info li{
+
+    margin-bottom:12px;
+}
+
+.buttons-container{
+
+    display:flex;
+
+    justify-content:flex-end;
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+.btn-cancelar{
+
+    border:1px solid #d7dde5;
+
+    background:white;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
+
+.btn-crear{
+
+    background:#2e56d3;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
