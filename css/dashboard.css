@@ -143,11 +143,19 @@ nav a.active{
 
     text-decoration:none;
 
-    padding:14px 22px;
+    padding:14px 24px;
 
     border-radius:10px;
 
     font-weight:600;
+
+    white-space:nowrap;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
 }
 
 .tickets-card{
@@ -306,14 +314,28 @@ select{
 }
 
 .page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
     padding:30px;
+
+    gap:20px;
+
+    flex-wrap:wrap;
 }
 
 .page-header h1{
-    font-size:48px;
-    color:#1a2942;
-}
 
+    font-size:48px;
+
+    color:#1a2942;
+
+    margin-bottom:10px;
+}
 .page-header p{
     margin-top:10px;
     color:#64748b;
