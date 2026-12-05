@@ -1,76 +1,160 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>OTIS - Mesa de Ayuda</title>
-
-    <link rel="stylesheet" href="./css/style.css">
-</head>
 <body>
 
-    <header>
-        <div class="logo">
-            OTIS
+    <!-- HEADER -->
+    <header class="header">
+
+        <div class="logo-container">
+
+            <div class="logo-icon">
+                🎫
+            </div>
+
+            <h2>OTIS</h2>
+
         </div>
 
-        <nav>
-            <a href="login.html">Iniciar Sesión</a>
-            <a href="registro.html">Registrarse</a>
-        </nav>
+        <div class="header-buttons">
+
+            <a href="login.html" class="btn-secundario">
+                Iniciar Sesión
+            </a>
+
+            <a href="registro.html" class="btn-primario">
+                Registrarse
+            </a>
+
+        </div>
+
     </header>
 
-    <main>
+    <!-- HERO -->
 
-        <section class="hero">
+    <section class="hero">
 
-            <div class="hero-text">
+        <div class="hero-left">
 
-                <span>MESA DE AYUDA TECNOLÓGICA</span>
+            <span class="subtitle">
+                MESA DE AYUDA TECNOLÓGICA
+            </span>
 
-                <h1>
-                    Sistema de Gestión de Tickets y
-                    Soporte Tecnológico
-                </h1>
+            <h1>
+                Sistema de Gestión de Tickets y Soporte Tecnológico
+            </h1>
 
-                <p>
-                    Reporta incidencias, sigue el avance de tus solicitudes y
-                    comunícate con el equipo de soporte desde un solo lugar.
-                </p>
+            <p>
+                Reporta incidencias, sigue el avance de tus solicitudes y
+                comunícate con el equipo de soporte desde un solo lugar.
+            </p>
 
-                <div class="botones">
-                    <a href="login.html">
-                        Iniciar Sesión
-                    </a>
+            <div class="hero-buttons">
 
-                    <a href="registro.html">
-                        Registrarse
-                    </a>
+                <a href="login.html" class="btn-primario">
+                    Iniciar Sesión
+                </a>
+
+                <a href="registro.html" class="btn-secundario">
+                    Registrarse
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-right">
+
+            <div class="ticket-card">
+
+                <div class="card-header">
+
+                    <span>VISTA DEL PORTAL</span>
+
+                    <span>01 / SEGUIMIENTO</span>
+
+                </div>
+
+                <div class="card-body">
+
+                    <h3>Mis Tickets</h3>
+
+                    <div class="ticket-item">
+                        <p>OT-0241</p>
+                        <strong>Acceso a la VPN</strong>
+                    </div>
+
+                    <div class="ticket-item">
+                        <p>OT-0238</p>
+                        <strong>Error de correo</strong>
+                    </div>
+
+                    <div class="ticket-item">
+                        <p>OT-0229</p>
+                        <strong>Instalar software</strong>
+                    </div>
+
                 </div>
 
             </div>
 
-            <div class="hero-preview">
+        </div>
 
-                <h3>Mis Tickets</h3>
+    </section>
 
-                <div>
-                    OT-0241 - Acceso VPN
-                </div>
+    <!-- FUNCIONALIDADES -->
 
-                <div>
-                    OT-0238 - Error de correo
-                </div>
+    <section class="features">
 
-                <div>
-                    OT-0229 - Instalar software
-                </div>
+        <span class="subtitle">
+            FUNCIONALIDADES
+        </span>
 
+        <h2>
+            Todo el soporte, en un solo lugar
+        </h2>
+
+        <div class="cards-container">
+
+            <div class="feature-card">
+                <h3>Crear tickets</h3>
+                <p>Reporta incidencias o solicita asistencia.</p>
             </div>
 
-        </section>
+            <div class="feature-card">
+                <h3>Dar seguimiento</h3>
+                <p>Consulta el avance de tus solicitudes.</p>
+            </div>
 
-    </main>
+            <div class="feature-card">
+                <h3>Comentarios</h3>
+                <p>Comunícate con el equipo técnico.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Técnicos</h3>
+                <p>Identifica quién atiende tu ticket.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Estados</h3>
+                <p>Abierto, en proceso y cerrado.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <div>
+            <strong>OTIS · Mesa de Ayuda</strong>
+            <p>Área de Tecnologías de la Información</p>
+        </div>
+
+        <div>
+            © 2026 OTIS
+        </div>
+
+    </footer>
 
 </body>
-</html>
