@@ -72,3 +72,110 @@ nav a.active{
 .sidebar-footer{
     margin-top:auto;
 }
+
+.topbar{
+    height:70px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:0 35px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.user-info{
+    text-align:right;
+}
+
+.user-info strong{
+    display:block;
+}
+
+.user-info span{
+    color:#64748b;
+    font-size:14px;
+}
+
+.welcome-card{
+
+    margin:30px;
+
+    background:#eef4ff;
+
+    border:1px solid #dbe8ff;
+
+    border-radius:18px;
+
+    padding:30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+}
+
+.welcome-card h1{
+
+    font-size:52px;
+
+    color:#162a4d;
+}
+
+.welcome-card p{
+
+    margin-top:8px;
+
+    color:#64748b;
+}
+
+.create-button{
+
+    background:#3156d3;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:14px 22px;
+
+    border-radius:10px;
+
+    font-weight:600;
+}
+
+.tickets-card{
+
+    margin:0 30px 30px;
+
+    background:white;
+
+    border-radius:18px;
+
+    border:1px solid #e5e7eb;
+}
+
+.tickets-header{
+
+    padding:25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.tickets-header h2{
+
+    color:#162a4d;
+}
+
+.tickets-header p{
+
+    margin-top:8px;
+
+    color:#64748b;
+}
