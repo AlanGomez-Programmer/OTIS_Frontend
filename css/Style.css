@@ -2,89 +2,207 @@
     margin:0;
     padding:0;
     box-sizing:border-box;
-    font-family: Arial, sans-serif;
+    font-family: 'Segoe UI', sans-serif;
 }
 
 body{
-    background:#f5f7fc;
+    background:#f3f5fb;
+    color:#172b4d;
 }
 
-header{
+.header{
+    background:#fff;
+
     display:flex;
     justify-content:space-between;
     align-items:center;
 
-    padding:20px 100px;
+    padding:25px 80px;
 
-    background:white;
+    border-bottom:1px solid #e5e7eb;
 }
 
-nav{
+.logo-container{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.logo-icon{
+    width:45px;
+    height:45px;
+
+    background:#2f56d6;
+
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:white;
+}
+
+.header-buttons{
     display:flex;
     gap:15px;
 }
 
-nav a{
-    text-decoration:none;
-    padding:10px 20px;
+.btn-primario{
+    background:#2f56d6;
+    color:white;
 
-    border-radius:8px;
-
-    border:1px solid #dcdcdc;
-
-    color:#1d2b4f;
-}
-
-.hero{
-    display:flex;
-
-    justify-content:space-between;
-
-    align-items:center;
-
-    padding:80px 100px;
-}
-
-.hero-text{
-    width:50%;
-}
-
-.hero-text h1{
-    font-size:60px;
-    color:#1d2b4f;
-}
-
-.hero-text p{
-    margin-top:20px;
-    color:#667085;
-}
-
-.botones{
-    margin-top:30px;
-}
-
-.botones a{
     text-decoration:none;
 
     padding:12px 20px;
 
-    background:#3056d3;
-
-    color:white;
-
-    border-radius:8px;
-
-    margin-right:10px;
+    border-radius:10px;
 }
 
-.hero-preview{
-    background:#162f68;
+.btn-secundario{
+    background:white;
+
+    border:1px solid #d7dde5;
+
+    color:#172b4d;
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+}
+
+.hero{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:80px;
+}
+
+.hero-left{
+    width:55%;
+}
+
+.subtitle{
+    color:#2f56d6;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:2px;
+}
+
+.hero-left h1{
+
+    margin-top:20px;
+
+    font-size:72px;
+
+    line-height:1;
+
+    color:#162a4d;
+}
+
+.hero-left p{
+
+    margin-top:25px;
+
+    font-size:20px;
+
+    color:#667085;
+}
+
+.hero-buttons{
+
+    margin-top:35px;
+
+    display:flex;
+
+    gap:15px;
+}
+
+.ticket-card{
+
+    background:#142f6b;
 
     color:white;
 
+    width:460px;
+
+    border-radius:25px;
+
     padding:30px;
+}
 
-    width:400px;
+.card-header{
 
-    border-radius:20px;
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:25px;
+
+    font-size:12px;
+
+    letter-spacing:2px;
+}
+
+.ticket-item{
+
+    background:white;
+
+    color:#172b4d;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-top:12px;
+}
+
+.features{
+
+    background:white;
+
+    padding:80px;
+}
+
+.features h2{
+
+    margin-top:15px;
+
+    margin-bottom:40px;
+
+    font-size:52px;
+}
+
+.cards-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(5,1fr);
+
+    gap:20px;
+}
+
+.feature-card{
+
+    border:1px solid #e5e7eb;
+
+    border-radius:16px;
+
+    padding:25px;
+
+    min-height:200px;
+}
+
+.footer{
+
+    background:#eef2f8;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:40px 80px;
 }
