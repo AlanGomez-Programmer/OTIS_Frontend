@@ -16,11 +16,59 @@ body{
 
 .sidebar{
     width:260px;
-    background:#14326b;
+    background:#17346d;
     color:white;
     padding:25px;
+
+    display:flex;
+    flex-direction:column;
 }
 
 .main-content{
     flex:1;
+}
+
+.logo{
+    display:flex;
+    gap:12px;
+    align-items:center;
+    margin-bottom:40px;
+}
+
+.logo-icon{
+    width:42px;
+    height:42px;
+    background:#2e56d3;
+    border-radius:10px;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.menu-title{
+    font-size:12px;
+    margin-bottom:20px;
+    opacity:.8;
+}
+
+nav{
+    display:flex;
+    flex-direction:column;
+    gap:8px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    border-radius:10px;
+}
+
+nav a.active{
+    background:#2b4f91;
+}
+
+.sidebar-footer{
+    margin-top:auto;
 }
