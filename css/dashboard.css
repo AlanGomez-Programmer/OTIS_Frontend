@@ -469,3 +469,60 @@ select{
 
     cursor:pointer;
 }
+
+.admin-ticket{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 25px;
+
+    border-top:1px solid #e5e7eb;
+}
+
+.ticket-actions{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+}
+
+.assign-btn{
+
+    background:#2e56d3;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+.assign-btn:hover{
+
+    background:#2046bf;
+}
+
+.team-button{
+
+    background:white;
+
+    border:1px solid #d7dde5;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Administrador | OTIS</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎫
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ADMINISTRACIÓN
+        </div>
+
+        <nav>
+
+            <a class="active" href="#">
+                Inicio
+            </a>
+
+            <a href="#">
+                Tickets
+            </a>
+
+            <a href="#">
+                Equipo técnico
+            </a>
+
+            <a href="#">
+                Reportes
+            </a>
+
+            <a href="#">
+                Configuración
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+                Administración /
+
+                <strong>
+                    Vista general
+                </strong>
+            </div>
+
+            <div class="user-info">
+
+                <strong id="nombreUsuario">
+                    Administrador
+                </strong>
+
+                <span id="rolUsuario">
+                    Administrador
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="page-header">
+
+            <h1>
+                Asignación de tickets
+            </h1>
+
+            <p>
+                24 tickets activos · 5 sin asignar
+            </p>
+
+        </section>
+
+        <!-- CARD PRINCIPAL -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <div>
+
+                    <h2>
+                        Por asignar
+                    </h2>
+
+                    <p>
+                        Elige un ticket para asignarlo a un técnico.
+                    </p>
+
+                </div>
+
+                <button class="team-button">
+                    Ver los 5 tickets
+                </button>
+
+            </div>
+
+            <!-- Ticket 1 -->
+
+            <div class="admin-ticket">
+
+                <div>
+
+                    <strong>
+                        Error de correo
+                    </strong>
+
+                    <p>
+                        OT-0238 · Correo y cuentas · 30 nov 2026
+                    </p>
+
+                </div>
+
+                <div class="ticket-actions">
+
+                    <span class="priority-alta">
+                        Alta
+                    </span>
+
+                    <button class="assign-btn">
+                        Asignar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Ticket 2 -->
+
+            <div class="admin-ticket">
+
+                <div>
+
+                    <strong>
+                        Fallo de impresión
+                    </strong>
+
+                    <p>
+                        OT-0234 · Equipos · 29 nov 2026
+                    </p>
+
+                </div>
+
+                <div class="ticket-actions">
+
+                    <span class="priority-media">
+                        Media
+                    </span>
+
+                    <button class="assign-btn">
+                        Asignar
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Ticket 3 -->
+
+            <div class="admin-ticket">
+
+                <div>
+
+                    <strong>
+                        Alta de usuario
+                    </strong>
+
+                    <p>
+                        OT-0248 · Correo y cuentas · 03 dic 2026
+                    </p>
+
+                </div>
+
+                <div class="ticket-actions">
+
+                    <span class="priority-baja">
+                        Baja
+                    </span>
+
+                    <button class="assign-btn">
+                        Asignar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
