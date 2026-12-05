@@ -304,3 +304,168 @@ select{
 
     cursor:pointer;
 }
+
+.page-header{
+    padding:30px;
+}
+
+.page-header h1{
+    font-size:48px;
+    color:#1a2942;
+}
+
+.page-header p{
+    margin-top:10px;
+    color:#64748b;
+}
+
+.alert-card{
+
+    margin:0 30px 20px;
+
+    background:#fff0ee;
+
+    border:1px solid #ffd5cf;
+
+    border-radius:14px;
+
+    padding:18px 22px;
+}
+
+.alert-card strong{
+    color:#b42318;
+}
+
+.alert-card p{
+    margin-top:8px;
+    color:#7a271a;
+}
+
+.ticket-table{
+
+    width:100%;
+
+    border-collapse:collapse;
+}
+
+.ticket-table th{
+
+    background:#f8fafc;
+
+    padding:14px;
+
+    text-align:left;
+
+    color:#64748b;
+
+    font-size:14px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.ticket-table td{
+
+    padding:18px 14px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.priority-alta{
+
+    background:#fde8e8;
+
+    color:#b42318;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.priority-media{
+
+    background:#fff4d6;
+
+    color:#8a6300;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.priority-baja{
+
+    background:#eef2f6;
+
+    color:#475467;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.status-abierto{
+
+    background:#eef4ff;
+
+    color:#3156d3;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.status-proceso{
+
+    background:#fff4d6;
+
+    color:#8a6300;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.status-cerrado{
+
+    background:#e8f5e9;
+
+    color:#2e7d32;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.ticket-table a{
+
+    color:#3156d3;
+
+    text-decoration:none;
+
+    font-weight:600;
+}
+
+.team-button{
+
+    background:white;
+
+    border:1px solid #d7dde5;
+
+    padding:12px 20px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+}
