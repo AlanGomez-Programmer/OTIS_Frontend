@@ -528,9 +528,7 @@ select{
 }
 
 .search-bar{
-
     display:flex;
-
     gap:15px;
 
     padding:25px;
@@ -539,15 +537,20 @@ select{
 }
 
 .search-bar input{
-
     flex:1;
+}
+
+.search-bar select{
+    width:220px;
 }
 
 .ticket-row{
 
     display:grid;
 
-    grid-template-columns:3fr 1fr 1fr 1fr;
+    grid-template-columns: 4fr 1.2fr 1.2fr 1fr;
+
+    gap:20px;
 
     align-items:center;
 
@@ -556,18 +559,60 @@ select{
     border-bottom:1px solid #e5e7eb;
 }
 
+.ticket-info{
+
+    background:none;
+
+    padding:0;
+}
+
+.ticket-info strong{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    color:#1a2942;
+}
+
 .ticket-info p{
 
-    margin-top:8px;
-
     color:#64748b;
+
+    font-size:14px;
+}
+
+.status-abierto,
+.status-proceso,
+.status-cerrado{
+
+    display:inline-block;
+
+    width:120px;
+
+    text-align:center;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
 }
 
 .ticket-row a{
 
-    color:#3156d3;
-
     text-decoration:none;
 
+    color:#3156d3;
+
     font-weight:600;
+}
+
+.ticket-counter{
+
+    padding:15px 25px;
+
+    color:#64748b;
+
+    font-size:14px;
 }
