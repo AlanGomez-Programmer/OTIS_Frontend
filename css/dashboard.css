@@ -684,3 +684,27 @@ select{
 
     border:1px solid #d7dde5;
 }
+.profile-card{
+
+    padding:30px;
+}
+.profile-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #e5e7eb;
+}
+.profile-row span{
+
+    color:#64748b;
+}
+.profile-card .btn-crear{
+
+    margin-top:25px;
+}
