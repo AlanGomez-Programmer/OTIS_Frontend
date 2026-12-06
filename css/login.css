@@ -102,39 +102,25 @@ body{
 }
 
 .badge{
-
     display:inline-block;
-
     background:#eef3ff;
-
     color:#3056d3;
-
     padding:8px 14px;
-
     border-radius:20px;
-
     font-size:12px;
-
     font-weight:600;
-
     margin-bottom:18px;
 }
 
 .login-card h1{
-
     color:#172b4d;
-
     margin-bottom:12px;
-
     font-size:42px;
 }
 
 .login-card p{
-
     color:#667085;
-
     margin-bottom:25px;
-
     line-height:1.5;
 }
 
@@ -236,6 +222,42 @@ hr{
     color:#3056d3;
 
     font-weight:600;
+}
+
+/* mensaje */
+.info p{
+    display: none;
+    margin-top: 10px;
+    margin-bottom: 0;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.info p.mostrar{
+    display: block;
+    animation: subirSuave 0.3s ease forwards;
+}
+
+.info p.error{
+    background-color: rgba(255, 60, 60, 0.126);
+    color: rgb(255, 0, 0);
+}
+
+.info p.aceptado{
+    background-color: rgba(60, 255, 73, 0.126);
+    color: rgb(17, 255, 0);
+}
+
+@keyframes subirSuave {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    } 
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
 
 /* FOOTER */
