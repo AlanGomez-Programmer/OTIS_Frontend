@@ -143,11 +143,19 @@ nav a.active{
 
     text-decoration:none;
 
-    padding:14px 22px;
+    padding:14px 24px;
 
     border-radius:10px;
 
     font-weight:600;
+
+    white-space:nowrap;
+
+    display:inline-flex;
+
+    align-items:center;
+
+    justify-content:center;
 }
 
 .tickets-card{
@@ -306,14 +314,28 @@ select{
 }
 
 .page-header{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-end;
+
     padding:30px;
+
+    gap:20px;
+
+    flex-wrap:wrap;
 }
 
 .page-header h1{
-    font-size:48px;
-    color:#1a2942;
-}
 
+    font-size:48px;
+
+    color:#1a2942;
+
+    margin-bottom:10px;
+}
 .page-header p{
     margin-top:10px;
     color:#64748b;
@@ -525,4 +547,168 @@ select{
     border-radius:10px;
 
     cursor:pointer;
+}
+
+.search-bar{
+    display:flex;
+    gap:15px;
+
+    padding:25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.search-bar input{
+    flex:1;
+}
+
+.search-bar select{
+    width:220px;
+}
+
+.ticket-row{
+
+    display:grid;
+
+    grid-template-columns: 4fr 1.2fr 1.2fr 1fr;
+
+    gap:20px;
+
+    align-items:center;
+
+    padding:20px 25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.ticket-info{
+
+    background:none;
+
+    padding:0;
+}
+
+.ticket-info strong{
+
+    display:block;
+
+    margin-bottom:6px;
+
+    color:#1a2942;
+}
+
+.ticket-info p{
+
+    color:#64748b;
+
+    font-size:14px;
+}
+
+.status-abierto,
+.status-proceso,
+.status-cerrado{
+
+    display:inline-block;
+
+    width:120px;
+
+    text-align:center;
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    font-size:12px;
+}
+
+.ticket-row a{
+
+    text-decoration:none;
+
+    color:#3156d3;
+
+    font-weight:600;
+}
+
+.ticket-counter{
+
+    padding:15px 25px;
+
+    color:#64748b;
+
+    font-size:14px;
+}
+
+.comment-message{
+
+    padding:25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.comment-message p{
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+}
+
+.comment-message small{
+
+    color:#64748b;
+}
+
+.comment-message.support{
+
+    background:#f8fafc;
+}
+.comment-form{
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+.comment-form textarea{
+
+    width:100%;
+
+    resize:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #d7dde5;
+}
+.profile-card{
+
+    padding:30px;
+}
+.profile-row{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+    border-bottom:1px solid #e5e7eb;
+}
+.profile-row span{
+
+    color:#64748b;
+}
+.profile-card .btn-crear{
+
+    margin-top:25px;
+}
+.profile-card{
+
+    padding:25px;
 }

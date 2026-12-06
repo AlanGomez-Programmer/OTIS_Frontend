@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Gestión de Tickets | OTIS</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎫
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ADMINISTRACIÓN
+        </div>
+
+        <nav>
+
+            <a href="dashboard-admin.html">
+                Inicio
+            </a>
+
+            <a class="active" href="tickets-admin.html">
+                Tickets
+            </a>
+
+            <a href="equipo-tecnico.html">
+                Equipo técnico
+            </a>
+
+            <a href="reportes.html">
+                Reportes
+            </a>
+
+            <a href="configuracion.html">
+                Configuración
+            </a>
+
+            <a href="index.html">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                Administración /
+                <strong>Gestión de Tickets</strong>
+
+            </div>
+
+            <div class="user-info">
+
+                <strong id="nombreUsuario">
+                    Usuario
+                </strong>
+
+                <span id="rolUsuario">
+                    Administrador
+                </span>
+
+            </div>
+
+        </header>
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Gestión de Tickets
+                </h1>
+
+                <p>
+                    Administra y asigna tickets a los técnicos del equipo.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="tickets-card">
+
+            <div class="search-bar">
+
+                <input
+                    type="text"
+                    placeholder="Buscar ticket">
+
+                <select>
+
+                    <option>
+                        Todos los estados
+                    </option>
+
+                    <option>
+                        Abierto
+                    </option>
+
+                    <option>
+                        En proceso
+                    </option>
+
+                    <option>
+                        Cerrado
+                    </option>
+
+                </select>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Error de correo corporativo
+                    </strong>
+
+                    <p>
+                        OT-0251 · Ana Pérez
+                    </p>
+
+                </div>
+
+                <span class="priority-alta">
+                    Alta
+                </span>
+
+                <span>
+                    Sin asignar
+                </span>
+
+                <a href="detalle-ticket-admin.html">
+                    Asignar →
+                </a>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Problema VPN
+                    </strong>
+
+                    <p>
+                        OT-0252 · Luis Gómez
+                    </p>
+
+                </div>
+
+                <span class="priority-media">
+                    Media
+                </span>
+
+                <span>
+                    Carlos Pérez
+                </span>
+
+                <a href="detalle-ticket-admin.html">
+                    Gestionar →
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>
