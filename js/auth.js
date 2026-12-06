@@ -21,7 +21,13 @@ function sesionValida(){
 }
 
 function protegerPagina(){
-    if(!sesionValida){
+    if(!sesionValida()){
         cerrarSesion();
+    }
+}
+
+function validarVentanaUsuario(rol, rolPermitido){
+    if (rol != rolPermitido){
+        window.location.href = "login.html";
     }
 }
