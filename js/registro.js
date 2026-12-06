@@ -29,7 +29,7 @@ async function registrarUsuario(event){
         document.getElementById("contrasena").value.trim();
 
     const confirmarContrasena =
-        document.getElementById("confirmarContrasena").value.trim();
+        document.getElementById("confirmPassword").value.trim();
 
     if(
         !nombre ||
