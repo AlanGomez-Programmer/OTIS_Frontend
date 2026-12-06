@@ -16,6 +16,8 @@
 
 <div class="dashboard">
 
+    <!-- SIDEBAR -->
+
     <aside class="sidebar">
 
         <div class="logo">
@@ -37,31 +39,32 @@
 
         <nav>
 
-            <a class="active" href="#">
-                Inicio
-            </a>
+    <a class="active" href="mis-tickets.html">
+        Mis solicitudes
+    </a>
 
-            <a href="#">
-                Mis solicitudes
-            </a>
+    <a href="crear-ticket.html">
+        Crear ticket
+    </a>
+    <a href="comentarios.html">
+        Comentarios
+    </a>
 
-            <a href="crear-ticket.html">
-                Crear ticket
-            </a>
+    <a href="perfil.html">
+        Perfil
+    </a>
 
-            <a href="#">
-                Comentarios
-            </a>
+    <a href="index.html">
+        Cerrar sesión
+    </a>
 
-            <a href="#">
-                Perfil
-            </a>
-
-        </nav>
+</nav>
 
         <div class="sidebar-footer">
 
-            <strong>Portal de soporte</strong>
+            <strong>
+                Portal de soporte
+            </strong>
 
             <p>
                 Área de Tecnologías de la Información
@@ -71,6 +74,8 @@
 
     </aside>
 
+    <!-- MAIN -->
+
     <main class="main-content">
 
         <!-- TOPBAR -->
@@ -78,22 +83,17 @@
         <header class="topbar">
 
             <div>
-
-                Portal de soporte
-
-                /
-
+                Portal de soporte /
                 <strong>Inicio</strong>
-
             </div>
 
             <div class="user-info">
 
                 <strong>
-                    Ana Martínez
+                    Usuario
                 </strong>
 
-                <span>
+                <span id="rolUsuario">
                     Usuario
                 </span>
 
@@ -101,14 +101,14 @@
 
         </header>
 
-        <!-- WELCOME -->
+        <!-- BIENVENIDA -->
 
         <section class="welcome-card">
 
             <div>
 
-                <h1>
-                    Hola, Ana
+                <h1 id="saludoUsuario">
+                    Bienvenido al Portal de Soporte
                 </h1>
 
                 <p>
@@ -123,7 +123,7 @@
 
         </section>
 
-        <!-- TICKETS -->
+        <!-- RESUMEN -->
 
         <section class="tickets-card">
 
@@ -134,8 +134,92 @@
                 </h2>
 
                 <p>
-                    2 abiertas · 1 en proceso · 2 cerradas
+                    Consulta el estado actual de tus tickets.
                 </p>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Acceso a la VPN
+                    </strong>
+
+                    <p>
+                        OT-0241 · Conectividad
+                    </p>
+
+                </div>
+
+                <span class="status-proceso">
+                    En proceso
+                </span>
+
+                <span>
+                    Lucía Torres
+                </span>
+
+                <a href="detalle-ticket.html">
+                    Ver detalle →
+                </a>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Error de correo
+                    </strong>
+
+                    <p>
+                        OT-0238 · Correo y cuentas
+                    </p>
+
+                </div>
+
+                <span class="status-abierto">
+                    Abierto
+                </span>
+
+                <span>
+                    Sin asignar
+                </span>
+
+                <a href="detalle-ticket.html">
+                    Ver detalle →
+                </a>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Instalar software
+                    </strong>
+
+                    <p>
+                        OT-0225 · Software
+                    </p>
+
+                </div>
+
+                <span class="status-cerrado">
+                    Cerrado
+                </span>
+
+                <span>
+                    Mateo Cruz
+                </span>
+
+                <a href="detalle-ticket.html">
+                    Ver detalle →
+                </a>
 
             </div>
 
