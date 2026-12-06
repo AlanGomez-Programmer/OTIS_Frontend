@@ -638,3 +638,49 @@ select{
 
     font-size:14px;
 }
+
+.comment-message{
+
+    padding:25px;
+
+    border-bottom:1px solid #e5e7eb;
+}
+
+.comment-message p{
+
+    margin-top:10px;
+
+    margin-bottom:10px;
+}
+
+.comment-message small{
+
+    color:#64748b;
+}
+
+.comment-message.support{
+
+    background:#f8fafc;
+}
+.comment-form{
+
+    padding:25px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:15px;
+}
+.comment-form textarea{
+
+    width:100%;
+
+    resize:none;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    border:1px solid #d7dde5;
+}
