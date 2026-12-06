@@ -19,3 +19,9 @@ function sesionValida(){
     const venceEn = Number(localStorage.getItem("venceEn"));
     return token && Date.now() < venceEn;
 }
+
+function protegerPagina(){
+    if(!sesionValida){
+        cerrarSesion();
+    }
+}
