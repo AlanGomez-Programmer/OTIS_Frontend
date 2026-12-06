@@ -6,7 +6,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Comentarios Técnico | OTIS</title>
+    <title>Cola del Equipo | OTIS</title>
 
     <link rel="stylesheet" href="./css/dashboard.css">
 
@@ -47,11 +47,11 @@
                 Mis asignados
             </a>
 
-            <a href="cola-equipo.html">
+            <a class="active" href="cola-equipo.html">
                 Cola del equipo
             </a>
 
-            <a class="active" href="comentarios-tecnico.html">
+            <a href="comentarios-tecnico.html">
                 Comentarios
             </a>
 
@@ -65,6 +65,18 @@
 
         </nav>
 
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
     </aside>
 
     <main class="main-content">
@@ -74,7 +86,7 @@
             <div>
 
                 Soporte técnico /
-                <strong>Comentarios</strong>
+                <strong>Cola del equipo</strong>
 
             </div>
 
@@ -97,11 +109,11 @@
             <div>
 
                 <h1>
-                    Comentarios
+                    Cola del equipo
                 </h1>
 
                 <p>
-                    Gestiona la comunicación con los usuarios.
+                    Visualiza la carga general de tickets del área técnica.
                 </p>
 
             </div>
@@ -110,82 +122,143 @@
 
         <section class="tickets-card">
 
-            <div class="tickets-header">
+            <div class="search-bar">
 
-                <h2>
-                    Conversación Ticket OT-0241
-                </h2>
+                <input
+                    type="text"
+                    placeholder="Buscar por ID o título">
 
-                <p>
-                    Acceso a la VPN
-                </p>
+                <select>
 
-            </div>
+                    <option>
+                        Todos los estados
+                    </option>
 
-            <div class="comment-message">
+                    <option>
+                        Abierto
+                    </option>
 
-                <strong>
-                    Usuario
-                </strong>
+                    <option>
+                        En proceso
+                    </option>
 
-                <p>
-                    No puedo conectarme a la VPN desde mi equipo.
-                </p>
+                    <option>
+                        Cerrado
+                    </option>
 
-                <small>
-                    30/11/2026 - 08:30
-                </small>
-
-            </div>
-
-            <div class="comment-message support">
-
-                <strong>
-                    Técnico
-                </strong>
-
-                <p>
-                    Estamos revisando la configuración del acceso remoto.
-                </p>
-
-                <small>
-                    30/11/2026 - 09:10
-                </small>
+                </select>
 
             </div>
 
-            <div class="comment-message">
+            <div class="ticket-row">
 
-                <strong>
-                    Usuario
-                </strong>
+                <div class="ticket-info">
 
-                <p>
-                    Gracias por la ayuda.
-                </p>
+                    <strong>
+                        Error de correo corporativo
+                    </strong>
 
-                <small>
-                    30/11/2026 - 09:30
-                </small>
+                    <p>
+                        OT-0251 · Ana Pérez
+                    </p>
+
+                </div>
+
+                <span class="status-abierto">
+                    Abierto
+                </span>
+
+                <span class="priority-alta">
+                    Alta
+                </span>
+
+                <a href="detalle-ticket-tecnico.html">
+                    Ver →
+                </a>
 
             </div>
 
-            <div class="comment-form">
+            <div class="ticket-row">
 
-                <label>
-                    Respuesta técnica
-                </label>
+                <div class="ticket-info">
 
-                <textarea
-                    rows="5"
-                    placeholder="Escribe una actualización para el usuario...">
-                </textarea>
+                    <strong>
+                        Configurar impresora de red
+                    </strong>
 
-                <button class="btn-crear">
+                    <p>
+                        OT-0252 · Carlos López
+                    </p>
 
-                    Enviar respuesta
+                </div>
 
-                </button>
+                <span class="status-proceso">
+                    En proceso
+                </span>
+
+                <span class="priority-media">
+                    Media
+                </span>
+
+                <a href="detalle-ticket-tecnico.html">
+                    Ver →
+                </a>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Instalación de Office
+                    </strong>
+
+                    <p>
+                        OT-0253 · María Ruiz
+                    </p>
+
+                </div>
+
+                <span class="status-abierto">
+                    Abierto
+                </span>
+
+                <span class="priority-baja">
+                    Baja
+                </span>
+
+                <a href="detalle-ticket-tecnico.html">
+                    Ver →
+                </a>
+
+            </div>
+
+            <div class="ticket-row">
+
+                <div class="ticket-info">
+
+                    <strong>
+                        Acceso VPN remoto
+                    </strong>
+
+                    <p>
+                        OT-0254 · Luis Gómez
+                    </p>
+
+                </div>
+
+                <span class="status-proceso">
+                    En proceso
+                </span>
+
+                <span class="priority-alta">
+                    Alta
+                </span>
+
+                <a href="detalle-ticket-tecnico.html">
+                    Ver →
+                </a>
 
             </div>
 
