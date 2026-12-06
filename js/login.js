@@ -1,4 +1,5 @@
 const URL_API = "http://localhost:8080/auth/login";
+let temporizador;
 
 document.getElementById("login").addEventListener("submit", async (e)=> {
     e.preventDefault();
@@ -20,21 +21,52 @@ document.getElementById("login").addEventListener("submit", async (e)=> {
         const data = await respuesta.json();
 
         if (!respuesta.ok){
-            console.log("Correo o contraseña incorrecta")
+            mostrarAlerta("¡Correo o contraseña inválida!", "error");
+            return;
         }
 
         guardarSesion(data);
 
         if(data.rol === "Admin"){
-            window.location.href = "dashboard-admin.html"
+            mostrarAlerta("¡Bienvenido!", "aceptado");
+            setTimeout(()=>{
+                window.location.href = "dashboard-admin.html"
+            }, 3000);
         } else if (data.rol === "Tecnico"){
-            window.location.href = "dashboard-tecnico.html"
+            mostrarAlerta("¡Bienvenido!", "aceptado");
+            setTimeout(()=>{
+                window.location.href = "dashboard-tecnico.html"
+            }, 3000);
+        } else if (data.rol === "Usuario") {
+            mostrarAlerta("¡Bienvenido!", "aceptado");
+            setTimeout(()=>{
+                window.location.href = "dashboard-usuario.html"
+            }, 3000);
         } else {
-            window.location.href = "dashboard-usuario.html"
+            mostrarError("¡Correo o contraseña inválida!")
         }
-
+ 
     } catch (error){
-        console.log(error)
+        mostrarAlerta("¡Correo o contraseña inválida!", "error");
     }
 
 })
+
+function mostrarAlerta(mensaje, tipo, duracion = 3000){
+
+    const contenedorMensaje = document.querySelector(".info");
+    const texto = contenedorMensaje.querySelector("p"); 
+
+    texto.classList.remove("mostrar", "error", "aceptado");
+    void  texto.offsetWidth;
+
+    texto.textContent = mensaje;
+    texto.classList.add("mostrar", tipo);
+
+    clearTimeout(temporizador);
+    temporizador = setTimeout(() =>{
+        texto.classList.remove("mostrar", "error", "aceptado")
+    }, duracion)
+
+
+}
