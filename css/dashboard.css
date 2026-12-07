@@ -266,19 +266,24 @@ nav a.active{
     border-color:#94a3b8;
 }
 
-/* Botón dentro del tickets-header - estilo más sutil */
+/* Botón dentro del tickets-header - estilo minimalista outline */
 .tickets-header .team-button,
 .tickets-header .create-button{
-    background:linear-gradient(135deg, #10b981, #059669);
-    box-shadow:0 4px 12px rgba(16,185,129,0.25);
-    padding:12px 24px;
+    background:transparent;
+    border:2px solid #17346d;
+    color:#17346d;
+    box-shadow:none;
+    padding:10px 22px;
     font-size:14px;
+    font-weight:600;
 }
 
 .tickets-header .team-button:hover,
 .tickets-header .create-button:hover{
-    background:linear-gradient(135deg, #059669, #047857);
-    box-shadow:0 6px 16px rgba(16,185,129,0.35);
+    background:#17346d;
+    color:#fff;
+    transform:translateY(-1px);
+    box-shadow:0 4px 10px rgba(23,52,109,0.15);
 }
 
 /* INPUTS */
