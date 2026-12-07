@@ -248,3 +248,25 @@ async function listaTicketsHardware(token) {
 
     }
 }
+
+async function listaTicketsSoftware(token) {
+    try{
+        const response = await fetch(`${URL_API}/tickets/categoria/software`,
+            {
+                method: "GET",
+                headers: {
+                    "Authorization": "Bearer " + token
+                }
+            })
+
+            const tickets = await response.json();
+
+            if (!response.ok){
+                mostrarAlertaListaTicket(response.message, "error")
+                return null;
+            }
+            return tickets;
+    } catch(error){
+
+    }
+}

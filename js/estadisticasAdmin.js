@@ -14,7 +14,8 @@ document.addEventListener("DOMContentLoaded", async () => {
     const totalTicketsCerrados = document.querySelector("#cantidadTicketsCerrados");
 
     const totalTicketsHardware = document.querySelector("#cantidadTicketsHardware");
-
+    const totalTicketsSoftware = document.querySelector("#cantidadTicketsSoftware");
+    
     const respuesta = await listaTickets(token);
     const respuestaAbierta = await listaTicketsAbiertos(token);
     const respuestaAsignados = await listaTicketsAsignados(token);
@@ -23,6 +24,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const respuestaCerrados = await listaTicketsCerrados(token);
 
     const respeustaHardware = await listaTicketsHardware(token);
+    const respeustaSoftware = await listaTicketsSoftware(token);
 
     const total = respuesta.length;
     const totalAbiertos = respuestaAbierta.length;
@@ -32,6 +34,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     const totalCerrados =  respuestaCerrados.length;
 
     const totalHardware = respeustaHardware.length;
+    const totalSoftware = respeustaSoftware.length;
 
     totalTickets.textContent = total;
     totalTicketsAbiertos.textContent = totalAbiertos;
@@ -41,4 +44,5 @@ document.addEventListener("DOMContentLoaded", async () => {
     totalTicketsCerrados.textContent = totalCerrados;
 
     totalTicketsHardware.textContent = totalHardware;
+    totalTicketsSoftware.textContent = totalSoftware;
 })
