@@ -85,11 +85,11 @@
 
             <div class="user-info">
 
-                <strong>
+                <strong id="nombreUsuario">
                     Técnico
                 </strong>
 
-                <span>
+                <span id="rolUsuario">
                     Técnico
                 </span>
 
@@ -119,43 +119,48 @@
 
                 <input
                     type="text"
+                    id="buscarTicket"
                     placeholder="Buscar por ID o título">
 
-                <select>
+                <select id="filtroEstado">
 
-                    <option>
+                    <option value="">
                         Todos los estados
                     </option>
 
-                    <option>
-                        Abierto
+                    <option value="ABIERTA">
+                        Abierta
                     </option>
 
-                    <option>
+                    <option value="EN PROCESO">
                         En proceso
                     </option>
 
-                    <option>
-                        Cerrado
+                    <option value="RESUELTA">
+                        Resuelta
+                    </option>
+
+                    <option value="CERRADA">
+                        Cerrada
                     </option>
 
                 </select>
 
-                <select>
+                <select id="filtroPrioridad">
 
-                    <option>
-                        Prioridad
+                    <option value="">
+                        Todas las prioridades
                     </option>
 
-                    <option>
+                    <option value="ALTA">
                         Alta
                     </option>
 
-                    <option>
+                    <option value="MEDIA">
                         Media
                     </option>
 
-                    <option>
+                    <option value="BAJA">
                         Baja
                     </option>
 
@@ -163,93 +168,9 @@
 
             </div>
 
-            <!-- FILA 1 -->
+            <!-- AQUÍ SE CARGARÁN LOS TICKETS DINÁMICAMENTE -->
 
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Acceso a la VPN
-                    </strong>
-
-                    <p>
-                        OT-0241 · Ana Martínez · Hoy, en 2 h 15 min
-                    </p>
-
-                </div>
-
-                <span class="status-proceso">
-                    En proceso
-                </span>
-
-                <span class="priority-alta">
-                    Alta
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Abrir →
-                </a>
-
-            </div>
-
-            <!-- FILA 2 -->
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Conexión Wi‑Fi intermitente
-                    </strong>
-
-                    <p>
-                        OT-0245 · Sofía Luna · Hoy, en 4 h
-                    </p>
-
-                </div>
-
-                <span class="status-abierto">
-                    Abierto
-                </span>
-
-                <span class="priority-alta">
-                    Alta
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Abrir →
-                </a>
-
-            </div>
-
-            <!-- FILA 3 -->
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Actualizar cliente de correo
-                    </strong>
-
-                    <p>
-                        OT-0244 · Mario Vega · Mañana
-                    </p>
-
-                </div>
-
-                <span class="status-proceso">
-                    En proceso
-                </span>
-
-                <span class="priority-media">
-                    Media
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Abrir →
-                </a>
+            <div id="contenedorTickets">
 
             </div>
 
@@ -258,6 +179,8 @@
     </main>
 
 </div>
+
+<script src="./js/mis-asignados.js"></script>
 
 </body>
 </html>
