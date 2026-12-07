@@ -6,9 +6,20 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     const token = localStorage.getItem("token");
 
-    //ESTADO
+    
+
     const totalUsuarios = document.querySelector("#cantidadUsuarios");
+    const totalTecnicos = document.querySelector("#cantidadTecnicos");
+
+
     const respuestaUsuarios = await listaUsuarios(token); 
-    const total = respuestaUsuarios.length;
-    totalUsuarios.textContent = total;
+    const respuestaTecnicos = await listaTecnicos(token);
+
+
+    const totalU = respuestaUsuarios.length;
+    const totalT = respuestaTecnicos.length;
+
+    
+    totalUsuarios.textContent = totalU;
+    totalTecnicos.textContent = totalT;
 })
