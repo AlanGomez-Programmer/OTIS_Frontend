@@ -117,7 +117,8 @@
             </h1>
 
             <p>
-                24 tickets activos · 5 sin asignar
+                <span id="totalTicketsActivos"></span> tickets activos ·
+                <span id="ticketsSinAsignar"></span> sin asignar
             </p>
 
         </section>
@@ -140,101 +141,13 @@
 
                 </div>
 
-                <button class="team-button">
-                    Ver los 5 tickets
+                <button class="team-button" id="verTodosTickets">
+                    Ver los tickets
                 </button>
 
             </div>
 
-            <!-- Ticket 1 -->
-
-            <div class="admin-ticket">
-
-                <div>
-
-                    <strong>
-                        Error de correo
-                    </strong>
-
-                    <p>
-                        OT-0238 · Correo y cuentas · 30 nov 2026
-                    </p>
-
-                </div>
-
-                <div class="ticket-actions">
-
-                    <span class="priority-alta">
-                        Alta
-                    </span>
-
-                    <button class="assign-btn">
-                        Asignar
-                    </button>
-
-                </div>
-
-            </div>
-
-            <!-- Ticket 2 -->
-
-            <div class="admin-ticket">
-
-                <div>
-
-                    <strong>
-                        Fallo de impresión
-                    </strong>
-
-                    <p>
-                        OT-0234 · Equipos · 29 nov 2026
-                    </p>
-
-                </div>
-
-                <div class="ticket-actions">
-
-                    <span class="priority-media">
-                        Media
-                    </span>
-
-                    <button class="assign-btn">
-                        Asignar
-                    </button>
-
-                </div>
-
-            </div>
-
-            <!-- Ticket 3 -->
-
-            <div class="admin-ticket">
-
-                <div>
-
-                    <strong>
-                        Alta de usuario
-                    </strong>
-
-                    <p>
-                        OT-0248 · Correo y cuentas · 03 dic 2026
-                    </p>
-
-                </div>
-
-                <div class="ticket-actions">
-
-                    <span class="priority-baja">
-                        Baja
-                    </span>
-
-                    <button class="assign-btn">
-                        Asignar
-                    </button>
-
-                </div>
-
-            </div>
+            <div id="contenedorPorAsignar"></div>
 
         </section>
 

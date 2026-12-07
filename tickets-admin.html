@@ -111,85 +111,41 @@
             <div class="search-bar">
 
                 <input
+                    id="buscarTicket"
                     type="text"
-                    placeholder="Buscar ticket">
+                    placeholder="Buscar por ID o título">
 
-                <select>
+                <select id="filtroEstado">
 
-                    <option>
+                    <option value="">
                         Todos los estados
                     </option>
 
-                    <option>
-                        Abierto
+                    <option value="ABIERTA">
+                        Abierta
                     </option>
 
-                    <option>
+                    <option value="ASIGNADA">
+                        Asignada
+                    </option>
+
+                    <option value="EN_PROCESO">
                         En proceso
                     </option>
 
-                    <option>
-                        Cerrado
+                    <option value="RESUELTA">
+                        Resuelta
+                    </option>
+
+                    <option value="CERRADA">
+                        Cerrada
                     </option>
 
                 </select>
 
             </div>
 
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Error de correo corporativo
-                    </strong>
-
-                    <p>
-                        OT-0251 · Ana Pérez
-                    </p>
-
-                </div>
-
-                <span class="priority-alta">
-                    Alta
-                </span>
-
-                <span>
-                    Sin asignar
-                </span>
-
-                <a href="detalle-ticket-admin.html">
-                    Asignar →
-                </a>
-
-            </div>
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Problema VPN
-                    </strong>
-
-                    <p>
-                        OT-0252 · Luis Gómez
-                    </p>
-
-                </div>
-
-                <span class="priority-media">
-                    Media
-                </span>
-
-                <span>
-                    Carlos Pérez
-                </span>
-
-                <a href="detalle-ticket-admin.html">
-                    Gestionar →
-                </a>
-
+            <div id="contenedorTickets">
             </div>
 
         </section>
@@ -202,5 +158,6 @@
 <script src="./js/auth.js"></script>
 <script src="./js/api.js"></script>
 <script src="./js/dashboArdAdmin.js"></script>
+<script src="./js/ticketsAdmin.js"></script>
 
 </html>

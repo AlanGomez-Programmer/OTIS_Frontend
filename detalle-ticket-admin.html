@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle Ticket | OTIS</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎫
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ADMINISTRACIÓN
+        </div>
+
+        <nav>
+
+            <a href="dashboard-admin.html">
+                Inicio
+            </a>
+
+            <a class="active" href="tickets-admin.html">
+                Tickets
+            </a>
+
+            <a href="equipo-tecnico.html">
+                Equipo técnico
+            </a>
+
+            <a href="reportes.html">
+                Reportes
+            </a>
+
+            <a href="configuracion.html">
+                Configuración
+            </a>
+
+            <a href="index.html">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                Administración /
+                <strong>Detalle Ticket</strong>
+
+            </div>
+
+            <div class="user-info">
+
+                <strong class="rolUsuario">
+
+                </strong>
+
+                <span id="rolUsuario">
+                    Administrador
+                </span>
+
+            </div>
+
+        </header>
+
+        <section class="page-header">
+
+            <div>
+
+                <h1 id="tituloTicket">
+                    Cargando...
+                </h1>
+
+                <p id="codigoTicket">
+                    Cargando...
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Información del Ticket
+                </h2>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-row">
+
+                    <span>
+                        Estado
+                    </span>
+
+                    <select id="estadoTicket">
+
+                        <option value="1">
+                            Abierta
+                        </option>
+
+                        <option value="2">
+                            Asignada
+                        </option>
+
+                        <option value="3">
+                            En proceso
+                        </option>
+
+                        <option value="4">
+                            Resuelta
+                        </option>
+
+                        <option value="5">
+                            Cerrada
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+                        Prioridad
+                    </span>
+
+                    <span
+                        id="prioridadTicket"
+                        class="priority-alta">
+
+                        Cargando...
+
+                    </span>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+                        Categoría
+                    </span>
+
+                    <strong id="categoriaTicket">
+
+                        Cargando...
+
+                    </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+                        Solicitante
+                    </span>
+
+                    <strong id="solicitanteTicket">
+
+                        No disponible
+
+                    </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+                        Fecha de creación
+                    </span>
+
+                    <strong id="fechaTicket">
+
+                        Cargando...
+
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DESCRIPCIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Descripción
+                </h2>
+
+            </div>
+
+            <div
+                class="profile-card"
+                id="descripcionTicket">
+
+                Cargando...
+
+            </div>
+
+        </section>
+
+        <!-- ASIGNACIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Asignación
+                </h2>
+
+                <p>
+                    Asigna el ticket a un técnico del equipo.
+                </p>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-row">
+
+                    <span>
+                        Técnico
+                    </span>
+
+                    <select id="tecnicoSelect">
+
+                        <option value="">
+                            Selecciona un técnico
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <button
+                        type="button"
+                        class="assign-btn"
+                        id="btnAsignarTecnico">
+
+                        Asignar ticket
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COMENTARIOS -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Historial de comentarios
+                </h2>
+
+            </div>
+
+            <div id="listaComentariosTicket"></div>
+
+            <div class="comment-form" id="formComentario">
+
+                <label for="nuevoComentario">
+                    Agregar comentario
+                </label>
+
+                <textarea
+                    id="nuevoComentario"
+                    rows="4"
+                    maxlength="300"
+                    placeholder="Escribe tu comentario..."></textarea>
+
+                <p class="comentario-alerta" id="alertaComentario"></p>
+
+                <div class="comentario-pie">
+
+                    <small id="contadorComentario">0/300</small>
+
+                    <button class="btn-crear" type="button" id="btnEnviarComentario">
+                        Enviar comentario
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="./js/auth.js"></script>
+<script src="./js/api.js"></script>
+<script src="./js/dashboArdAdmin.js"></script>
+<script src="./js/comentarios.js"></script>
+<script src="./js/detalleTicketAdmin.js"></script>
+
+</body>
+</html>
