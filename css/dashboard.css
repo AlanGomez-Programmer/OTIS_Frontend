@@ -128,58 +128,65 @@ nav a.active{
 /* TOPBAR */
 
 .topbar{
-    height:72px;
-    background:#fff;
+    height:64px;
+    background:linear-gradient(90deg, #17346d 0%, #0f4c81 100%);
     display:flex;
     justify-content:space-between;
     align-items:center;
     padding:0 40px;
-    border-bottom:1px solid #e2e8f0;
-    box-shadow:0 2px 8px rgba(0,0,0,0.04);
+    box-shadow:0 4px 16px rgba(23,52,109,0.15);
 }
 
 .topbar > div{
-    font-size:15px;
-    color:#64748b;
+    font-size:14px;
+    color:rgba(255,255,255,0.9);
 }
 
 .topbar > div strong{
-    color:#17346d;
+    color:#fff;
     font-weight:600;
 }
 
 .user-info{
     text-align:right;
+    display:flex;
+    align-items:center;
+    gap:12px;
 }
 
 .user-info strong{
-    display:block;
     font-size:15px;
-    color:#0f172a;
+    color:#fff;
 }
 
 .user-info span{
-    color:#64748b;
     font-size:13px;
+    color:rgba(255,255,255,0.7);
+    background:rgba(255,255,255,0.1);
+    padding:6px 14px;
+    border-radius:50px;
 }
 
 /* PAGE HEADER */
 
 .page-header{
-    padding:40px 40px 30px;
+    padding:32px 40px 24px;
+    background:linear-gradient(135deg, #fff 0%, #f8fafc 100%);
+    border-bottom:1px solid #e2e8f0;
 }
 
 .page-header h1{
-    font-size:48px;
+    font-size:42px;
     color:#17346d;
     font-weight:700;
     letter-spacing:-0.5px;
-    margin-bottom:10px;
+    margin-bottom:8px;
 }
 
 .page-header p{
     color:#64748b;
-    font-size:16px;
+    font-size:15px;
+    max-width:600px;
 }
 
 /* CARDS */
