@@ -2,6 +2,8 @@ const API_URL = "http://localhost:8080";
 
 document.addEventListener("DOMContentLoaded", () => {
 
+    console.log("DETALLE TICKET CARGADO");
+
     cargarDetalleTicket();
 
 });
@@ -19,6 +21,11 @@ async function cargarDetalleTicket() {
             Number(
                 parametros.get("id")
             );
+
+        console.log(
+            "ID Ticket:",
+            idTicket
+        );
 
         const token =
             localStorage.getItem(
@@ -47,10 +54,20 @@ async function cargarDetalleTicket() {
         const tickets =
             await response.json();
 
+        console.log(
+            "Tickets:",
+            tickets
+        );
+
         const ticket =
             tickets.find(
                 t => t.id === idTicket
             );
+
+        console.log(
+            "Ticket encontrado:",
+            ticket
+        );
 
         if (!ticket) {
 
@@ -120,39 +137,31 @@ function mostrarTicket(ticket) {
     const estado =
         ticket.estadoTicket?.nombre;
 
-    if (
-        estado === "ABIERTA"
-    ) {
+    switch (estado) {
 
-        estadoSelect.value =
-            "Abierto";
+        case "ABIERTA":
+            estadoSelect.value =
+                "Abierto";
+            break;
 
-    }
+        case "EN_PROCESO":
+            estadoSelect.value =
+                "En proceso";
+            break;
 
-    if (
-        estado === "EN_PROCESO"
-    ) {
+        case "RESUELTA":
+            estadoSelect.value =
+                "Resuelto";
+            break;
 
-        estadoSelect.value =
-            "En proceso";
+        case "CERRADA":
+            estadoSelect.value =
+                "Cerrado";
+            break;
 
-    }
-
-    if (
-        estado === "RESUELTA"
-    ) {
-
-        estadoSelect.value =
-            "Resuelto";
-
-    }
-
-    if (
-        estado === "CERRADA"
-    ) {
-
-        estadoSelect.value =
-            "Cerrado";
+        default:
+            estadoSelect.value =
+                "Abierto";
 
     }
 
