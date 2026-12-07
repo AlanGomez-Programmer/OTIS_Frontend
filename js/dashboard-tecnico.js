@@ -12,39 +12,33 @@ async function cargarTickets() {
 
     try {
 
-        const response = await fetch(
-            `${API_URL}/tickets`
-        );
+        const token =
+    localStorage.getItem("token");
 
-        if (!response.ok) {
-            throw new Error(
-                "No se pudieron obtener los tickets"
-            );
+const response = await fetch(
+    `${API_URL}/tickets`,
+    {
+        headers: {
+            Authorization: `Bearer ${token}`
         }
+    }
+);
 
-        const tickets = await response.json();
+        console.log("Status:", response.status);
+        console.log("StatusText:", response.statusText);
 
-        console.log("Tickets:", tickets);
+        const texto = await response.text();
 
-        actualizarResumen(tickets);
-
-        mostrarTickets(tickets);
+        console.log("Respuesta:", texto);
 
     } catch (error) {
 
-        console.error(error);
-
-        document.getElementById("alertaTickets")
-            .textContent =
-            "❌ Error al cargar tickets";
-
-        document.getElementById("proximoTicket")
-            .textContent =
-            "No se pudo conectar con el servidor";
+        console.error("ERROR:", error);
 
     }
 
 }
+
 
 function actualizarResumen(tickets) {
 
