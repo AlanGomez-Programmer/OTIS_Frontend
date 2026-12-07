@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-16x16.svg" sizes="16x16">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-32x32.svg" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/otis-logo.svg" sizes="48x48">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crear Ticket | OTIS</title>
+
+    <link rel="stylesheet" href="../../css/dashboard.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="../../assets/logo/otis-logo.svg" alt="OTIS" width="42" height="42">
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ÁREA DE USUARIO
+        </div>
+
+       <nav>
+
+    <a href="dashboard-usuario.html">
+        Inicio
+    </a>
+
+    <a href="mis-tickets.html">
+        Mis solicitudes
+    </a>
+
+    <a class="active" href="crear-ticket.html">
+        Crear ticket
+    </a>
+
+    <a href="comentarios-usuario.html">
+        Comentarios
+    </a>
+
+    <a href="perfil-usuario.html">
+        Perfil
+    </a>
+
+    <a href="../../Login.html" id="cerrarSesion">
+        Cerrar sesión
+    </a>
+
+</nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+                Portal de soporte /
+                <strong>Crear ticket</strong>
+            </div>
+
+            <div class="user-info">
+
+                <strong class="nombreUsuario"> </strong>
+
+                <span id="rolUsuario">
+                    Usuario
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="page-header">
+
+            <div>
+
+                <span class="subtitle">
+                    NUEVA SOLICITUD
+                </span>
+
+                <h1>
+                    Crear ticket
+                </h1>
+
+                <p>
+                    Cuéntanos qué sucede para que podamos ayudarte.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO -->
+
+        <section class="ticket-layout">
+
+            <div class="ticket-form">
+
+                <div class="form-card">
+                    
+                    <div class="info">
+                        <p>
+                            
+                        </p>
+                    </div>
+
+                    <h2>
+                        Datos del ticket
+                    </h2>
+
+                    <p>
+                        Los campos marcados con * son obligatorios.
+                    </p>
+
+                    <hr>
+
+                    <label for="titulo">
+                        Título *
+                    </label>
+
+                    <input
+                        type="text"
+                        id="titulo"
+                        placeholder="Ej. No puedo conectarme a la VPN"
+                        required
+                    >
+                    <p id="errorTitulo"></p>
+
+                    <div class="form-row">
+
+                        <div>
+
+                            <label for="categoria">
+                                Categoría *
+                            </label>
+
+                            <select id="categorias">
+
+                                <option value="">
+                                    Selecciona una categoría
+                                </option>
+
+                            </select>
+                            <p id="errorCategoria"></p>
+                        </div>
+
+                        <div>
+
+                            <label for="prioridad">
+                                Prioridad
+                            </label>
+
+                            <select id="prioridades">
+
+                                <option value="">
+                                    Selecciona una categoría
+                                </option>
+                                
+                            </select>
+                            <p id="errorPrioridad"></p>
+
+                        </div>
+
+                    </div>
+
+                    <label for="descripcion">
+                        Descripción *
+                    </label>
+
+                    <textarea
+                        id="descripcion"
+                        rows="6"
+                        placeholder="Describe el problema, cuándo empezó y qué intentaste para resolverlo.">
+                    </textarea>
+                    <p id="errorDescripcion"></p>
+
+                    <div class="buttons-container">
+
+                        <button
+                            type="button"
+                            class="btn-cancelar">
+
+                            Cancelar
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="btn-crear"
+                            id="btnCrearTicket">
+
+                            Crear ticket
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- PANEL DERECHO -->
+
+            <aside class="ticket-info">
+
+                <h3>
+                    Antes de enviar
+                </h3>
+
+                <ul>
+
+                    <li>
+                        Explica qué pasó y desde cuándo.
+                    </li>
+
+                    <li>
+                        Incluye el mensaje de error cuando exista.
+                    </li>
+
+                    <li>
+                        Evita compartir contraseñas o datos sensibles.
+                    </li>
+
+                    <li>
+                        Adjunta capturas si son relevantes.
+                    </li>
+
+                </ul>
+
+            </aside>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../../js/api.js"></script>
+<script src="../../js/auth.js"></script>
+<script src="../../js/dashboard-usuario.js"></script>
+<script src="../../js/tickets-usuario.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-16x16.svg" sizes="16x16">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-32x32.svg" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/otis-logo.svg" sizes="48x48">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard Usuario | OTIS</title>
+
+    <link rel="stylesheet" href="../../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="../../assets/logo/otis-logo.svg" alt="OTIS" width="42" height="42">
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ÁREA DE USUARIO
+        </div>
+
+        <nav>
+
+    <a class="active" href="dashboard-usuario.html">
+        Inicio
+    </a>
+
+    <a href="mis-tickets.html">
+        Mis solicitudes
+    </a>
+
+    <a href="crear-ticket.html">
+        Crear ticket
+    </a>
+    <a href="comentarios-usuario.html">
+        Comentarios
+    </a>
+
+    <a href="perfil-usuario.html">
+        Perfil
+    </a>
+
+    <a href="../../Login.html" id="cerrarSesion">
+        Cerrar sesión
+    </a>
+
+</nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+
+        <header class="topbar">
+
+            <div>
+                Portal de soporte /
+                <strong>Inicio</strong>
+            </div>
+
+            <div class="user-info">
+
+                <strong class="nombreUsuario">
+                </strong>
+
+                <span id="rolUsuario">
+                    Usuario
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- BIENVENIDA -->
+
+        <section class="welcome-card">
+
+            <div>
+
+                <h1 id="saludoUsuario">
+                    Bienvenido al Portal de Soporte
+                </h1>
+
+                <p>
+                    Crea un ticket o revisa cómo avanzan tus solicitudes.
+                </p>
+
+            </div>
+
+            <a href="crear-ticket.html" class="create-button">
+                + Crear ticket
+            </a>
+
+        </section>
+
+        <!-- RESUMEN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Mis solicitudes
+                </h2>
+
+                <p>
+                    Consulta el estado actual de tus tickets.
+                </p>
+
+            </div>
+
+            <div id="mensaje">
+                <p></p>
+            </div>
+
+            <div id="ticketsDashboard"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/dashboard-usuario.js"></script>
+    
+</body>
+
+</html>

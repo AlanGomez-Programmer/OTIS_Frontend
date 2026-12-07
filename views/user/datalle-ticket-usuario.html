@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-16x16.svg" sizes="16x16">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-32x32.svg" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/otis-logo.svg" sizes="48x48">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle Ticket | OTIS</title>
+
+    <link rel="stylesheet" href="../../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="../../assets/logo/otis-logo.svg" alt="OTIS" width="42" height="42">
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ÁREA DE USUARIO
+        </div>
+
+        <nav>
+
+            <a href="dashboard-usuario.html">
+                Inicio
+            </a>
+
+            <a class="active" href="mis-tickets.html">
+                Mis solicitudes
+            </a>
+
+            <a href="crear-ticket.html">
+                Crear ticket
+            </a>
+
+            <a href="comentarios-usuario.html">
+                Comentarios
+            </a>
+
+            <a href="perfil-usuario.html">
+                Perfil
+            </a>
+
+            <a href="../../Login.html" id="cerrarSesion">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                Portal de soporte /
+
+                <strong>
+                    Detalle Ticket
+                </strong>
+
+            </div>
+
+            <div class="user-info">
+
+                <strong class="nombreUsuario">
+                </strong>
+
+                <span id="rolUsuario">
+                    Usuario
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- HEADER -->
+
+        <section class="page-header detalle-header">
+
+            <div>
+
+                <h1 id="tituloTicket">
+                    Cargando...
+                </h1>
+
+                <p id="codigoTicket"></p>
+
+            </div>
+
+            <div class="detalle-acciones">
+
+                <a href="mis-tickets.html" class="btn-cancelar btn-volver">
+                    ← Volver
+                </a>
+
+                <button type="button" class="btn-crear btn-resolver" id="btnResolver">
+                    Marcar como resuelto
+                </button>
+
+            </div>
+
+        </section>
+
+        <div id="mensaje" class="mensaje-detalle">
+            <p></p>
+        </div>
+
+        <!-- INFORMACIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Información del Ticket
+                </h2>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-row">
+
+                    <span>Estado</span>
+
+                    <span id="estadoTicket"></span>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Prioridad</span>
+
+                    <span id="prioridadTicket"></span>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Categoría</span>
+
+                    <strong id="categoriaTicket"></strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Técnico Asignado</span>
+
+                    <strong id="tecnicoTicket"></strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Fecha de creación</span>
+
+                    <strong id="fechaTicket"></strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Última actualización</span>
+
+                    <strong id="actualizacionTicket"></strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DESCRIPCIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Descripción
+                </h2>
+
+            </div>
+
+            <div class="profile-card" id="descripcionTicket"></div>
+
+        </section>
+
+        <!-- COMENTARIOS -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Historial de comentarios
+                </h2>
+
+            </div>
+
+            <div id="listaComentariosTicket"></div>
+
+            <div class="comment-form" id="formComentario">
+
+                <label for="nuevoComentario">
+                    Agregar comentario
+                </label>
+
+                <textarea
+                    id="nuevoComentario"
+                    rows="4"
+                    maxlength="300"
+                    placeholder="Escribe tu comentario..."></textarea>
+
+                <p class="comentario-alerta" id="alertaComentario"></p>
+
+                <div class="comentario-pie">
+
+                    <small id="contadorComentario">0/300</small>
+
+                    <button class="btn-crear" type="button" id="btnEnviarComentario">
+                        Enviar comentario
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+    <script src="../../js/api.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/dashboard-usuario.js"></script>
+    <script src="../../js/comentarios.js"></script>
+    <script src="../../js/detalle-ticket-usuario.js"></script>
+
+</body>
+
+</html>

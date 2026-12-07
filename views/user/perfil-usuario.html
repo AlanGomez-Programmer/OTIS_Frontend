@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-16x16.svg" sizes="16x16">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/favicon-32x32.svg" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="../../assets/logo/otis-logo.svg" sizes="48x48">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Perfil | OTIS</title>
+
+    <link rel="stylesheet" href="../../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="../../assets/logo/otis-logo.svg" alt="OTIS" width="42" height="42">
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ÁREA DE USUARIO
+        </div>
+
+        <nav>
+
+            <a href="dashboard-usuario.html">
+                Inicio
+            </a>
+
+            <a href="mis-tickets.html">
+                Mis solicitudes
+            </a>
+
+            <a href="crear-ticket.html">
+                Crear ticket
+            </a>
+
+            <a href="comentarios-usuario.html">
+                Comentarios
+            </a>
+
+            <a class="active" href="perfil-usuario.html">
+                Perfil
+            </a>
+
+            <a href="../../Login.html" id="cerrarSesion">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                Portal de soporte /
+
+                <strong>
+                    Perfil
+                </strong>
+
+            </div>
+
+            <div class="user-info">
+
+                <strong class="nombreUsuario">
+                </strong>
+
+                <span id="rolUsuario">
+                    Usuario
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Mi perfil
+                </h1>
+
+                <p>
+                    Consulta tu información personal y tu cuenta.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- PERFIL -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Información del usuario
+                </h2>
+
+                <p>
+                    Datos registrados en el sistema.
+                </p>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-row">
+
+                    <span>
+                        Nombre
+                    </span>
+
+                   <strong class="nombreUsuario">
+                    </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+                        Correo electrónico
+                    </span>
+
+                    <strong id="perfilCorreo">
+                       
+                    </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>
+                        Rol
+                    </span>
+
+                    <strong id="perfilRol">
+                        
+                    </strong>
+
+                </div>
+
+                <button class="btn-crear">
+
+                    Editar perfil
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+    <script src="../../js/api.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/dashboard-usuario.js"></script>
+    <script src="../../js/perfil-usuario.js"></script>
+
+</body>
+
+</html>

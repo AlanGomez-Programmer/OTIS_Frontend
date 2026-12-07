@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/favicon-16x16.svg" sizes="16x16">
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/favicon-32x32.svg" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/otis-logo.svg" sizes="48x48">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cola del Equipo | OTIS</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="./assets/logo/otis-logo.svg" alt="OTIS" width="42" height="42">
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+
+            ÁREA TÉCNICA
+
+        </div>
+
+        <nav>
+
+            <a href="dashboard-tecnico.html">
+                Inicio
+            </a>
+
+            <a href="mis-asignados.html">
+                Mis asignados
+            </a>
+
+            <a class="active" href="cola-equipo.html">
+                Cola del equipo
+            </a>
+
+            <a href="comentarios-tecnico.html">
+                Comentarios
+            </a>
+
+            <a href="perfil-tecnico.html">
+                Perfil
+            </a>
+
+            <a href="index.html">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                Soporte técnico /
+                <strong>Cola del equipo</strong>
+
+            </div>
+
+            <div class="user-info">
+
+                <strong id="nombreUsuario">
+                    Técnico
+                </strong>
+
+                <span id="rolUsuario">
+                    Técnico
+                </span>
+
+            </div>
+
+        </header>
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Cola del equipo
+                </h1>
+
+                <p>
+                    Visualiza la carga general de tickets del área técnica.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="tickets-card">
+
+            <div class="search-bar">
+
+                <input
+                    id="buscarTicket"
+                    type="text"
+                    placeholder="Buscar por ID o título">
+
+                <select id="filtroEstado">
+
+                    <option value="">
+                        Todos los estados
+                    </option>
+
+                    <option value="ABIERTA">
+                        Abierta
+                    </option>
+
+                    <option value="EN PROCESO">
+                        En proceso
+                    </option>
+
+                    <option value="RESUELTA">
+                        Resuelta
+                    </option>
+
+                    <option value="CERRADA">
+                        Cerrada
+                    </option>
+
+                </select>
+
+            </div>
+
+            <!-- TICKETS DINÁMICOS -->
+
+            <div id="contenedorTickets">
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="./js/cola-equipo.js"></script>
+
+</body>
+</html>

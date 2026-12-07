@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/favicon-16x16.svg" sizes="16x16">
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/favicon-32x32.svg" sizes="32x32">
+    <link rel="icon" type="image/svg+xml" href="./assets/logo/otis-logo.svg" sizes="48x48">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Detalle Ticket | OTIS</title>
+
+    <link rel="stylesheet" href="./css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                <img src="./assets/logo/otis-logo.svg" alt="OTIS" width="42" height="42">
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ÁREA DE USUARIO
+        </div>
+
+        <nav>
+
+            <a href="views/user/dashboard-usuario.html">
+                Inicio
+            </a>
+
+            <a class="active" href="views/user/mis-tickets.html">
+                Mis solicitudes
+            </a>
+
+            <a href="views/user/crear-ticket.html">
+                Crear ticket
+            </a>
+
+            <a href="views/user/comentarios-usuario.html">
+                Comentarios
+            </a>
+
+            <a href="views/user/perfil-usuario.html">
+                Perfil
+            </a>
+
+            <a href="Login.html">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+    </aside>
+
+    <!-- MAIN -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+
+                Portal de soporte /
+
+                <strong>
+                    Detalle Ticket
+                </strong>
+
+            </div>
+
+            <div class="user-info">
+
+                <strong>
+                    Usuario
+                </strong>
+
+                <span>
+                    Usuario
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- HEADER -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Acceso a la VPN
+                </h1>
+
+                <p>
+                    Ticket OT-0241
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Información del Ticket
+                </h2>
+
+            </div>
+
+            <div class="profile-card">
+
+                <div class="profile-row">
+
+                    <span>Estado</span>
+
+                    <span class="status-proceso">
+                        En proceso
+                    </span>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Prioridad</span>
+
+                    <span class="priority-alta">
+                        Alta
+                    </span>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Categoría</span>
+
+                    <strong>
+                        Redes
+                    </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Técnico Asignado</span>
+
+                    <strong>
+                        Lucía Torres
+                    </strong>
+
+                </div>
+
+                <div class="profile-row">
+
+                    <span>Fecha de creación</span>
+
+                    <strong>
+                        30 Nov 2026
+                    </strong>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- DESCRIPCIÓN -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Descripción
+                </h2>
+
+            </div>
+
+            <div class="profile-card">
+
+                No puedo conectarme a la VPN desde mi equipo.
+                He intentado reiniciar el cliente y volver a iniciar sesión,
+                pero el problema continúa.
+
+            </div>
+
+        </section>
+
+        <!-- COMENTARIOS -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Historial de comentarios
+                </h2>
+
+            </div>
+
+            <div class="comment-message">
+
+                <strong>
+                    Usuario
+                </strong>
+
+                <p>
+                    No puedo conectarme a la VPN.
+                </p>
+
+                <small>
+                    30/11/2026
+                </small>
+
+            </div>
+
+            <div class="comment-message support">
+
+                <strong>
+                    Técnico
+                </strong>
+
+                <p>
+                    Estamos revisando la configuración del servidor VPN.
+                </p>
+
+                <small>
+                    30/11/2026
+                </small>
+
+            </div>
+
+            <div class="comment-form">
+
+                <label>
+                    Agregar comentario
+                </label>
+
+                <textarea
+                    rows="4"
+                    placeholder="Escribe tu comentario...">
+                </textarea>
+
+                <button class="btn-crear">
+
+                    Enviar comentario
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+
+</html>
