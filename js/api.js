@@ -336,3 +336,25 @@ async function listaTicketsOtros(token) {
 
     }
 }
+
+async function listaUsuarios(token) {
+    try{
+        const response = await fetch(`${URL_API}/usuarios`,
+            {
+                method: "GET",
+                headers: {
+                    "Authorization": "Bearer " + token
+                }
+            })
+
+            const tickets = await response.json();
+
+            if (!response.ok){
+                mostrarAlertaListaTicket(response.message, "error")
+                return null;
+            }
+            return tickets;
+    } catch(error){
+
+    }
+}
