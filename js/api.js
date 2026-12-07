@@ -1,0 +1,96 @@
+const URL_API = "http://localhost:8080"
+
+async function buscarDatos(correo, token){
+    try{
+        const respuesta = await fetch(`${URL_API}/usuarios/correo/${correo}`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        })
+
+        return await respuesta.json();
+    } catch (error) {
+        console.log(error);
+    }
+}
+
+async function listaCategorias(token) {
+    try{
+        const response = await fetch(`${URL_API}/categorias`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        } 
+        )
+        const categorias = await response.json();
+        return  categorias;
+    }catch (error){
+        console.log(error)
+    }
+}
+
+async function listaPrioridades(token){
+    try{
+        const response = await fetch(`${URL_API}/prioridades`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        })
+
+        if (!response.ok) {
+            console.log("No se puedo acceder a las prioridades")
+        }
+        return response.json();
+    } catch(error){
+        console.log(error)
+    }
+}
+
+async function crearTicket(idUsuario, ticket, token) {
+    try{
+        const response = await fetch(`${URL_API}/tickets/usuarios/${idUsuario}`, {
+            method: "POST",
+            headers: {
+                "Authorization": "Bearer " + token,
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(ticket)
+        });
+        
+        const respuesta = await response.json();
+
+        if(!response.ok){
+            mostrarAlertaTicket(respuesta.message, "error");
+            return null;
+        }
+
+        return respuesta;
+    } catch(error){
+        mostrarAlertaTicket("Error al crear ticket", "error")
+    }
+}
+
+async function listarTicketsUsuario(token, idUsuario){
+    try{
+        const response = await fetch(`${URL_API}/tickets/${idUsuario}`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        });
+        
+        const tickets = await response.json();
+
+        if (!response.ok){
+            mostrarAlertaListaTicket(response.message, "error")
+            return null;
+        }
+        return tickets;
+    } catch(error){
+
+    }
+
+}
