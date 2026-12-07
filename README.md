@@ -36,6 +36,8 @@ Al iniciar sesión, el sistema redirige a cada rol a su propio panel.
 
 ### Usuario (`views/user/`)
 
+La ruta `views/user/` abre `index.html`, que redirige al dashboard del usuario.
+
 | Vista | Archivo | Qué hace |
 | --- | --- | --- |
 | Inicio | `dashboard-usuario.html` | Muestra los tickets del usuario con su estado y técnico asignado |
@@ -57,6 +59,8 @@ Al iniciar sesión, el sistema redirige a cada rol a su propio panel.
 
 ### Administrador
 
+La ruta `views/admin/` abre `index.html`, que redirige al dashboard del administrador.
+
 | Vista | Archivo | Qué hace |
 | --- | --- | --- |
 | Inicio | `dashboard-admin.html` | Panel general del sistema |
@@ -70,7 +74,7 @@ Al iniciar sesión, el sistema redirige a cada rol a su propio panel.
 
 | Vista | Archivo |
 | --- | --- |
-| Página de inicio | `Index.html` |
+| Página de inicio | `index.html` |
 | Iniciar sesión | `Login.html` |
 | Registro | `Registro.html` |
 

@@ -96,7 +96,7 @@ async function registrarUsuario(event){
         if(response.ok){
             mostrarAlerta("¡Cuenta creada correctamente! Redirigiendo al inicio de sesión...", "aceptado", 0);
             setTimeout(() => {
-                window.location.href = "login.html";
+                window.location.href = "Login.html";
             }, 1800);
         }else{
             const error = await response.text();
