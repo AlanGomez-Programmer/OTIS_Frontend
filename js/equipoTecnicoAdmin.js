@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded", async () => {
 
     for (const tecnico of tecnicos) {
 
-        const tickets = await listarTicketsUsuario(token, tecnico.id);
+        const tickets = await listaTicketsUsuario(token, tecnico.id);
         const totalTickets = (tickets || []).length;
 
         const fila = document.createElement("div");

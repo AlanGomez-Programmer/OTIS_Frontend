@@ -8,7 +8,7 @@
 
     <title>Dashboard Usuario | OTIS</title>
 
-    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
 
 </head>
 
@@ -39,22 +39,26 @@
 
         <nav>
 
-    <a class="active" href="mis-tickets.html">
+    <a class="active" href="dashboard-usuario.html">
+        Inicio
+    </a>
+
+    <a href="mis-tickets.html">
         Mis solicitudes
     </a>
 
     <a href="crear-ticket.html">
         Crear ticket
     </a>
-    <a href="comentarios.html">
+    <a href="comentarios-usuario.html">
         Comentarios
     </a>
 
-    <a href="perfil.html">
+    <a href="perfil-usuario.html">
         Perfil
     </a>
 
-    <a href="index.html">
+    <a href="../../Login.html" id="cerrarSesion">
         Cerrar sesión
     </a>
 
@@ -89,8 +93,7 @@
 
             <div class="user-info">
 
-                <strong>
-                    Usuario
+                <strong class="nombreUsuario">
                 </strong>
 
                 <span id="rolUsuario">
@@ -139,89 +142,11 @@
 
             </div>
 
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Acceso a la VPN
-                    </strong>
-
-                    <p>
-                        OT-0241 · Conectividad
-                    </p>
-
-                </div>
-
-                <span class="status-proceso">
-                    En proceso
-                </span>
-
-                <span>
-                    Lucía Torres
-                </span>
-
-                <a href="detalle-ticket.html">
-                    Ver detalle →
-                </a>
-
+            <div id="mensaje">
+                <p></p>
             </div>
 
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Error de correo
-                    </strong>
-
-                    <p>
-                        OT-0238 · Correo y cuentas
-                    </p>
-
-                </div>
-
-                <span class="status-abierto">
-                    Abierto
-                </span>
-
-                <span>
-                    Sin asignar
-                </span>
-
-                <a href="detalle-ticket.html">
-                    Ver detalle →
-                </a>
-
-            </div>
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Instalar software
-                    </strong>
-
-                    <p>
-                        OT-0225 · Software
-                    </p>
-
-                </div>
-
-                <span class="status-cerrado">
-                    Cerrado
-                </span>
-
-                <span>
-                    Mateo Cruz
-                </span>
-
-                <a href="detalle-ticket.html">
-                    Ver detalle →
-                </a>
-
-            </div>
+            <div id="ticketsDashboard"></div>
 
         </section>
 
@@ -229,6 +154,10 @@
 
 </div>
 
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/api.js"></script>
+    <script src="../../js/dashboard-usuario.js"></script>
+    
 </body>
 
 </html>

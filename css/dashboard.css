@@ -221,6 +221,42 @@ nav a.active{
     border:1px solid #e5e7eb;
 }
 
+
+
+.info, #errorTitulo,
+#errorCategoria,
+#errorPrioridad,
+#errorDescripcion{
+    color: red;
+    margin-top: -20px;
+    margin-left: 5px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.info p, #mensaje p{
+    display: none;
+    margin-top: 10px;
+    margin-bottom: 0;
+    border-radius: 1rem;
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.info p.mostrar, #mensaje p.mostrar{
+    display: block;
+}
+
+.info p.error, #mensaje p.error{
+    background-color: rgba(255, 60, 60, 0.126);
+    color: rgb(255, 0, 0);
+}
+
+.info p.aceptado, #mensaje p.aceptado{
+    background-color: rgba(60, 255, 73, 0.126);
+    color: rgb(17, 255, 0);
+}
+
 input,
 textarea,
 select{
@@ -392,7 +428,7 @@ select{
     border-bottom:1px solid #e5e7eb;
 }
 
-.priority-alta{
+.priority-ALTA{
 
     background:#fde8e8;
 
@@ -405,7 +441,7 @@ select{
     font-size:12px;
 }
 
-.priority-media{
+.priority-MEDIA{
 
     background:#fff4d6;
 
@@ -418,7 +454,7 @@ select{
     font-size:12px;
 }
 
-.priority-baja{
+.priority-BAJA{
 
     background:#eef2f6;
 
@@ -431,7 +467,7 @@ select{
     font-size:12px;
 }
 
-.status-abierto{
+.status-ABIERTA{
 
     background:#eef4ff;
 
@@ -444,7 +480,7 @@ select{
     font-size:12px;
 }
 
-.status-proceso{
+.status-EN_PROCESO{
 
     background:#fff4d6;
 
@@ -457,7 +493,7 @@ select{
     font-size:12px;
 }
 
-.status-cerrado{
+.status-CERRADA{
 
     background:#e8f5e9;
 
@@ -711,4 +747,179 @@ select{
 .profile-card{
 
     padding:25px;
+}
+/* ================= VISTAS DEL USUARIO ================= */
+
+/* Etiquetas de estado / prioridad que faltaban */
+.etiqueta{
+    display:inline-block;
+    width:120px;
+    text-align:center;
+}
+
+.status-ASIGNADA{
+    background:#f3e8ff;
+    color:#6b21a8;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.status-RESUELTA{
+    background:#e0f7f4;
+    color:#0f766e;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+.priority-CRITICA{
+    background:#b42318;
+    color:white;
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+}
+
+/* Filtro de mis solicitudes */
+.search-bar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+#mensaje{
+    padding:0 25px;
+}
+
+#mensaje p.mostrar{
+    margin-bottom:15px;
+}
+
+/* Detalle del ticket */
+.detalle-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+    gap:20px;
+}
+
+.detalle-acciones{
+    display:flex;
+    gap:10px;
+}
+
+.btn-volver{
+    text-decoration:none;
+    display:inline-block;
+}
+
+.btn-resolver{
+    display:none;
+    background:#2e7d32;
+}
+
+.btn-crear:disabled{
+    opacity:0.6;
+    cursor:not-allowed;
+}
+
+.mensaje-detalle{
+    margin:0 30px;
+}
+
+#descripcionTicket{
+    white-space:pre-line;
+    color:#1a2942;
+    line-height:1.6;
+}
+
+/* Comentarios */
+.comentarios-vacio{
+    padding:25px;
+    color:#64748b;
+    font-size:14px;
+}
+
+.comentario-pie{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.comentario-pie small{
+    color:#64748b;
+}
+
+.comentario-alerta{
+    display:none;
+    border-radius:1rem;
+    padding:0.5rem;
+    text-align:center;
+    font-size:14px;
+}
+
+.comentario-alerta.mostrar{
+    display:block;
+}
+
+.comentario-alerta.error{
+    background-color:rgba(255, 60, 60, 0.126);
+    color:rgb(255, 0, 0);
+}
+
+.comentario-alerta.aceptado{
+    background-color:rgba(60, 255, 73, 0.126);
+    color:#2e7d32;
+}
+
+/* Lista desplegable de comentarios */
+.comentario-item{
+    border-bottom:1px solid #e5e7eb;
+}
+
+.comentario-cabecera{
+    width:100%;
+    display:grid;
+    grid-template-columns:1fr auto auto;
+    gap:20px;
+    align-items:center;
+    padding:20px 25px;
+    background:white;
+    border:none;
+    text-align:left;
+    cursor:pointer;
+    font-size:inherit;
+}
+
+.comentario-cabecera:hover{
+    background:#f8fafc;
+}
+
+.comentario-flecha{
+    font-size:18px;
+    color:#64748b;
+    transition:transform 0.2s;
+}
+
+.comentario-item.abierto .comentario-flecha{
+    transform:rotate(180deg);
+}
+
+.comentario-panel{
+    display:none;
+    background:#fbfcfe;
+    border-top:1px solid #e5e7eb;
+}
+
+.comentario-item.abierto .comentario-panel{
+    display:block;
+}
+
+/* El .ticket-info del panel lateral de crear-ticket le ponía borde a las filas */
+.ticket-row .ticket-info,
+.comentario-cabecera .ticket-info{
+    border:none;
+    background:none;
+    padding:0;
 }
