@@ -12,6 +12,10 @@ document.addEventListener("DOMContentLoaded", async () => {
     await cargarTicket(token);
     await cargarTecnicos(token);
 
+    if (ticketActual) {
+        await cargarSeccionComentarios(token);
+    }
+
     document
         .querySelector("#btnAsignarTecnico")
         .addEventListener("click", asignarTicket);
@@ -55,6 +59,43 @@ function mostrarTicket(ticket) {
 
     const estadoSelect = document.querySelector("#estadoTicket");
     estadoSelect.value = ticket.estadoTicket?.id || 1;
+
+}
+
+async function cargarSeccionComentarios(token) {
+
+    const contenedor = document.querySelector("#listaComentariosTicket");
+
+    await cargarComentarios(token, ticketActual.id, contenedor, idUsuarioAdmin);
+    prepararFormularioComentario(token, contenedor);
+
+}
+
+function prepararFormularioComentario(token, contenedor) {
+
+    const form = document.querySelector("#formComentario");
+    const textarea = document.querySelector("#nuevoComentario");
+    const contador = document.querySelector("#contadorComentario");
+    const boton = document.querySelector("#btnEnviarComentario");
+    const alerta = document.querySelector("#alertaComentario");
+
+    if (ticketActual.estadoTicket?.nombre === "CERRADA") {
+
+        form.innerHTML = "";
+
+        const cerrado = document.createElement("p");
+        cerrado.classList.add("comentarios-vacio");
+        cerrado.textContent = "Este ticket está cerrado, ya no se puede comentar.";
+
+        form.appendChild(cerrado);
+        return;
+    }
+
+    conectarContador(textarea, contador);
+
+    boton.addEventListener("click", async () => {
+        await enviarComentario(token, idUsuarioAdmin, ticketActual.id, textarea, contenedor, alerta, boton);
+    });
 
 }
 
