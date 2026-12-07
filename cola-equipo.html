@@ -97,7 +97,7 @@
             <div class="user-info">
 
                 <strong id="nombreUsuario">
-                    Usuario
+                    Técnico
                 </strong>
 
                 <span id="rolUsuario">
@@ -129,148 +129,39 @@
             <div class="search-bar">
 
                 <input
+                    id="buscarTicket"
                     type="text"
                     placeholder="Buscar por ID o título">
 
-                <select>
+                <select id="filtroEstado">
 
-                    <option>
+                    <option value="">
                         Todos los estados
                     </option>
 
-                    <option>
-                        Abierto
+                    <option value="ABIERTA">
+                        Abierta
                     </option>
 
-                    <option>
+                    <option value="EN PROCESO">
                         En proceso
                     </option>
 
-                    <option>
-                        Cerrado
+                    <option value="RESUELTA">
+                        Resuelta
+                    </option>
+
+                    <option value="CERRADA">
+                        Cerrada
                     </option>
 
                 </select>
 
             </div>
 
-            <!-- Ticket 1 -->
+            <!-- TICKETS DINÁMICOS -->
 
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Error de correo corporativo
-                    </strong>
-
-                    <p>
-                        OT-0251 · Ana Pérez
-                    </p>
-
-                </div>
-
-                <span class="status-abierto">
-                    Abierto
-                </span>
-
-                <span class="priority-alta">
-                    Alta
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Ver →
-                </a>
-
-            </div>
-
-            <!-- Ticket 2 -->
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Configurar impresora de red
-                    </strong>
-
-                    <p>
-                        OT-0252 · Carlos López
-                    </p>
-
-                </div>
-
-                <span class="status-proceso">
-                    En proceso
-                </span>
-
-                <span class="priority-media">
-                    Media
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Ver →
-                </a>
-
-            </div>
-
-            <!-- Ticket 3 -->
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Instalación de Office
-                    </strong>
-
-                    <p>
-                        OT-0253 · María Ruiz
-                    </p>
-
-                </div>
-
-                <span class="status-abierto">
-                    Abierto
-                </span>
-
-                <span class="priority-baja">
-                    Baja
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Ver →
-                </a>
-
-            </div>
-
-            <!-- Ticket 4 -->
-
-            <div class="ticket-row">
-
-                <div class="ticket-info">
-
-                    <strong>
-                        Acceso VPN remoto
-                    </strong>
-
-                    <p>
-                        OT-0254 · Luis Gómez
-                    </p>
-
-                </div>
-
-                <span class="status-proceso">
-                    En proceso
-                </span>
-
-                <span class="priority-alta">
-                    Alta
-                </span>
-
-                <a href="detalle-ticket-tecnico.html">
-                    Ver →
-                </a>
+            <div id="contenedorTickets">
 
             </div>
 
@@ -280,6 +171,7 @@
 
 </div>
 
-</body>
+<script src="./js/cola-equipo.js"></script>
 
+</body>
 </html>
