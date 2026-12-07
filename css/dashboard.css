@@ -266,6 +266,21 @@ nav a.active{
     border-color:#94a3b8;
 }
 
+/* Botón dentro del tickets-header - estilo más sutil */
+.tickets-header .team-button,
+.tickets-header .create-button{
+    background:linear-gradient(135deg, #10b981, #059669);
+    box-shadow:0 4px 12px rgba(16,185,129,0.25);
+    padding:12px 24px;
+    font-size:14px;
+}
+
+.tickets-header .team-button:hover,
+.tickets-header .create-button:hover{
+    background:linear-gradient(135deg, #059669, #047857);
+    box-shadow:0 6px 16px rgba(16,185,129,0.35);
+}
+
 /* INPUTS */
 
 input, textarea, select{
