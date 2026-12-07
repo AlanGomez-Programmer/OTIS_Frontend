@@ -2,57 +2,77 @@ const API_URL = "http://localhost:8080";
 
 document.addEventListener("DOMContentLoaded", () => {
 
+    console.log("Dashboard Técnico cargado");
+
     cargarTickets();
 
 });
 
-async function cargarTickets(){
+async function cargarTickets() {
 
-    try{
+    try {
 
         const response = await fetch(
             `${API_URL}/tickets`
         );
 
-        if(!response.ok){
-            throw new Error("No se pudieron obtener los tickets");
+        if (!response.ok) {
+            throw new Error(
+                "No se pudieron obtener los tickets"
+            );
         }
 
         const tickets = await response.json();
+
+        console.log("Tickets:", tickets);
 
         actualizarResumen(tickets);
 
         mostrarTickets(tickets);
 
-    }catch(error){
+    } catch (error) {
 
         console.error(error);
+
+        document.getElementById("alertaTickets")
+            .textContent =
+            "❌ Error al cargar tickets";
+
+        document.getElementById("proximoTicket")
+            .textContent =
+            "No se pudo conectar con el servidor";
 
     }
 
 }
 
-function actualizarResumen(tickets){
+function actualizarResumen(tickets) {
 
     document.getElementById("contadorTickets")
         .textContent =
-        `${tickets.length} tickets · Ordenados por vencimiento`;
+        `${tickets.length} tickets encontrados`;
 
     document.getElementById("alertaTickets")
         .textContent =
         `⚠️ ${tickets.length} tickets activos`;
 
-    if(tickets.length > 0){
+    if (tickets.length > 0) {
 
         document.getElementById("proximoTicket")
             .textContent =
-            `Próximo: OT-${tickets[0].id}`;
+            `Próximo ticket: OT-${tickets[0].id}`;
+
+    } else {
+
+        document.getElementById("proximoTicket")
+            .textContent =
+            "No hay tickets registrados";
 
     }
 
 }
 
-function mostrarTickets(tickets){
+function mostrarTickets(tickets) {
 
     const tabla =
         document.getElementById("tablaTickets");
@@ -61,17 +81,8 @@ function mostrarTickets(tickets){
 
     tickets.forEach(ticket => {
 
-        let prioridad =
-            ticket.prioridad?.nombre ||
-            ticket.prioridad?.descripcion ||
-            "Sin prioridad";
-
-        let estado =
-            ticket.estadoTicket?.nombre ||
-            ticket.estadoTicket?.descripcion ||
-            "Sin estado";
-
-        const fila = document.createElement("tr");
+        const fila =
+            document.createElement("tr");
 
         fila.innerHTML = `
 
@@ -88,17 +99,21 @@ function mostrarTickets(tickets){
             </td>
 
             <td>
-                ${prioridad}
+
+                ${obtenerPrioridad(ticket.prioridad)}
+
             </td>
 
             <td>
-                ${estado}
+
+                ${obtenerEstado(ticket.estadoTicket)}
+
             </td>
 
             <td>
-                ${formatearFecha(
-                    ticket.fechaCreacion
-                )}
+
+                ${formatearFecha(ticket.fechaCreacion)}
+
             </td>
 
             <td>
@@ -117,7 +132,53 @@ function mostrarTickets(tickets){
 
 }
 
-function formatearFecha(fecha){
+function obtenerPrioridad(prioridad) {
+
+    switch (prioridad) {
+
+        case 1:
+            return "Baja";
+
+        case 2:
+            return "Media";
+
+        case 3:
+            return "Alta";
+
+        case 4:
+            return "Crítica";
+
+        default:
+            return "Sin prioridad";
+
+    }
+
+}
+
+function obtenerEstado(estado) {
+
+    switch (estado) {
+
+        case 1:
+            return "Abierto";
+
+        case 2:
+            return "En proceso";
+
+        case 3:
+            return "Resuelto";
+
+        case 4:
+            return "Cerrado";
+
+        default:
+            return "Sin estado";
+
+    }
+
+}
+
+function formatearFecha(fecha) {
 
     return new Date(fecha)
         .toLocaleDateString("es-GT");
