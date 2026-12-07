@@ -204,3 +204,25 @@ async function listaTicketsAsignados(token) {
 
     }
 }
+
+async function listaTicketsResueltos(token) {
+    try{
+        const response = await fetch(`${URL_API}/tickets/resueltos`,
+            {
+                method: "GET",
+                headers: {
+                    "Authorization": "Bearer " + token
+                }
+            })
+
+            const tickets = await response.json();
+
+            if (!response.ok){
+                mostrarAlertaListaTicket(response.message, "error")
+                return null;
+            }
+            return tickets;
+    } catch(error){
+
+    }
+}
