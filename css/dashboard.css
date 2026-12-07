@@ -327,11 +327,13 @@ input:focus, textarea:focus, select:focus{
     align-items:center;
     padding:24px 32px;
     border-bottom:1px solid #e2e8f0;
-    transition:background 0.3s ease;
+    transition:all 0.3s ease;
+    background:#fff;
 }
 
 .ticket-row:hover, .admin-ticket:hover{
     background:#f8fafc;
+    transform:translateX(4px);
 }
 
 .ticket-info{
@@ -345,6 +347,11 @@ input:focus, textarea:focus, select:focus{
     color:#0f172a;
     font-size:16px;
     font-weight:600;
+    transition:color 0.3s ease;
+}
+
+.ticket-info strong:hover{
+    color:#17346d;
 }
 
 .ticket-info p{
@@ -363,41 +370,49 @@ input:focus, textarea:focus, select:focus{
     border-radius:50px;
     font-size:12px;
     font-weight:600;
+    letter-spacing:0.3px;
 }
 
 .priority-ALTA, .priority-CRITICA{
     background:#fef2f2;
     color:#dc2626;
+    border:1px solid #fecaca;
 }
 
 .priority-MEDIA{
     background:#fffbeb;
     color:#b45309;
+    border:1px solid #fde68a;
 }
 
 .priority-BAJA{
     background:#f1f5f9;
     color:#475569;
+    border:1px solid #e2e8f0;
 }
 
 .status-ABIERTA, .status-abierto{
     background:#eff6ff;
     color:#2563eb;
+    border:1px solid #bfdbfe;
 }
 
 .status-ASIGNADA, .status-EN_PROCESO, .status-proceso{
     background:#fffbeb;
     color:#b45309;
+    border:1px solid #fde68a;
 }
 
 .status-RESUELTA{
     background:#f0fdf4;
     color:#16a34a;
+    border:1px solid #bbf7d0;
 }
 
 .status-CERRADA, .status-cerrado{
     background:#f1f5f9;
     color:#64748b;
+    border:1px solid #e2e8f0;
 }
 
 /* LINKS */
@@ -407,30 +422,60 @@ input:focus, textarea:focus, select:focus{
     color:#17346d;
     font-weight:600;
     font-size:15px;
-    transition:color 0.3s ease;
+    padding:10px 20px;
+    border-radius:10px;
+    transition:all 0.3s ease;
+    background:transparent;
 }
 
 .ticket-row a:hover, .admin-ticket a:hover{
-    color:#10b981;
+    color:#fff;
+    background:#10b981;
+    transform:translateX(4px);
 }
 
 /* SEARCH BAR */
 
 .search-bar{
     display:flex;
-    gap:15px;
-    padding:24px 28px;
+    gap:16px;
+    padding:24px 32px;
     border-bottom:1px solid #e2e8f0;
+    background:#f8fafc;
 }
 
 .search-bar input{
     flex:1;
     margin:0;
+    padding:14px 18px;
+    border:2px solid #e2e8f0;
+    border-radius:12px;
+    font-size:15px;
+    transition:all 0.3s ease;
+}
+
+.search-bar input:focus{
+    border-color:#17346d;
+    box-shadow:0 0 0 4px rgba(23,52,109,0.1);
+    outline:none;
 }
 
 .search-bar select{
-    width:220px;
+    width:200px;
     margin:0;
+    padding:14px 18px;
+    border:2px solid #e2e8f0;
+    border-radius:12px;
+    font-size:15px;
+    background:#fff;
+    cursor:pointer;
+    transition:all 0.3s ease;
+}
+
+.search-bar select:focus{
+    border-color:#17346d;
+    box-shadow:0 0 0 4px rgba(23,52,109,0.1);
+    outline:none;
 }
 
 /* PROFILE CARD */
