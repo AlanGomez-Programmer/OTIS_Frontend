@@ -27,7 +27,9 @@ function protegerPagina(){
 }
 
 function validarVentanaUsuario(rol, rolPermitido){
-    if (rol != rolPermitido){
-        window.location.href = "login.html";
+    if (rol === rolPermitido){
+        console.log("Acceso permitido");
+    } else {
+        window.location.href = "Login.html";
     }
 }
