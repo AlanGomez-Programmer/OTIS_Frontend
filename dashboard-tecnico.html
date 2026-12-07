@@ -133,12 +133,12 @@
 
         <section class="alert-card">
 
-            <strong>
-                ⚠️ 3 tickets vencen hoy
+            <strong id="alertaTickets">
+                cargando...
             </strong>
 
-            <p>
-                Próximo: OT-0241 · 2 h 15 min
+            <p id="proximoTicket">
+                Cargando...
             </p>
 
         </section>
@@ -153,8 +153,8 @@
                     Tickets asignados
                 </h2>
 
-                <p>
-                    8 tickets · Ordenados por vencimiento
+                <p id="contadorTickets">
+                    Cargando...
                 </p>
 
             </div>
@@ -189,148 +189,10 @@
 
                 </thead>
 
-                <tbody>
+                  <tbody id="tablaTickets">
 
-                    <tr>
+              </tbody>
 
-                        <td>
-
-                            <strong>
-                                Acceso a la VPN
-                            </strong>
-
-                            <br>
-
-                            OT-0241 · Usuario
-
-                        </td>
-
-                        <td>
-
-                            <span class="priority-alta">
-                                Alta
-                            </span>
-
-                        </td>
-
-                        <td>
-
-                            <span class="status-proceso">
-                                En proceso
-                            </span>
-
-                        </td>
-
-                        <td>
-
-                            Hoy · 2 h 15 min
-
-                        </td>
-
-                        <td>
-
-                            <a href="detalle-ticket-tecnico.html">
-                              Abrir →
-                            </a>
-
-                        </td>
-
-                    </tr>
-
-                    <tr>
-
-                        <td>
-
-                            <strong>
-                                Error de correo
-                            </strong>
-
-                            <br>
-
-                            OT-0245 · Usuario
-
-                        </td>
-
-                        <td>
-
-                            <span class="priority-alta">
-                                Alta
-                            </span>
-
-                        </td>
-
-                        <td>
-
-                            <span class="status-abierto">
-                                Abierto
-                            </span>
-
-                        </td>
-
-                        <td>
-
-                            Hoy · 4 h
-
-                        </td>
-
-                        <td>
-
-                          <a href="detalle-ticket-tecnico.html">
-                             Abrir →
-                          </a>
-
-                        </td>
-
-                    </tr>
-
-                    <tr>
-
-                        <td>
-
-                            <strong>
-                                Actualizar cliente de correo
-                            </strong>
-
-                            <br>
-
-                            OT-0244 · Usuario
-
-                        </td>
-
-                        <td>
-
-                            <span class="priority-media">
-                                Media
-                            </span>
-
-                        </td>
-
-                        <td>
-
-                            <span class="status-proceso">
-                                En proceso
-                            </span>
-
-                        </td>
-
-                        <td>
-
-                            Mañana
-
-                        </td>
-
-                        <td>
-
-                            
-                          <a href="detalle-ticket-tecnico.html">
-                             Abrir →
-                          </a>
-
-                        </td>
-
-                    </tr>
-
-                </tbody>
 
             </table>
 
@@ -339,6 +201,8 @@
     </main>
 
 </div>
+
+<script src="./js/dashboard-tecnico.js"></script>
 
 </body>
 

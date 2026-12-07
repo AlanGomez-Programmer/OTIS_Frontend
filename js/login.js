@@ -20,6 +20,8 @@ document.getElementById("login").addEventListener("submit", async (e)=> {
 
         const data = await respuesta.json();
 
+        console.log("LOGIN RESPONSE:", data);
+
         if (!respuesta.ok){
             mostrarAlerta("¡Correo o contraseña inválida!", "error");
             return;

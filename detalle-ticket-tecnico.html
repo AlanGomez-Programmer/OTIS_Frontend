@@ -89,12 +89,12 @@
 
             <div>
 
-                <h1>
-                    Acceso a la VPN
+                <h1 id="tituloTicket">
+                    Cargando...
                 </h1>
 
-                <p>
-                    Ticket OT-0241
+                <p id="codigoTicket">
+                    Cargando...
                 </p>
 
             </div>
@@ -119,12 +119,23 @@
 
                     <span>Estado</span>
 
-                    <select>
+                    <select id="estadoTicket">
 
-                        <option>Abierto</option>
-                        <option selected>En proceso</option>
-                        <option>Resuelto</option>
-                        <option>Cerrado</option>
+                        <option>
+                            Abierto
+                        </option>
+
+                        <option>
+                            En proceso
+                        </option>
+
+                        <option>
+                            Resuelto
+                        </option>
+
+                        <option>
+                            Cerrado
+                        </option>
 
                     </select>
 
@@ -132,40 +143,58 @@
 
                 <div class="profile-row">
 
-                    <span>Prioridad</span>
+                    <span>
+                        Prioridad
+                    </span>
 
-                    <span class="priority-alta">
-                        Alta
+                    <span
+                        id="prioridadTicket"
+                        class="priority-alta">
+
+                        Cargando...
+
                     </span>
 
                 </div>
 
                 <div class="profile-row">
 
-                    <span>Categoría</span>
+                    <span>
+                        Categoría
+                    </span>
 
-                    <strong>
-                        Redes
+                    <strong id="categoriaTicket">
+
+                        Cargando...
+
                     </strong>
 
                 </div>
 
                 <div class="profile-row">
 
-                    <span>Solicitante</span>
+                    <span>
+                        Solicitante
+                    </span>
 
-                    <strong>
-                        Ana Martínez
+                    <strong id="solicitanteTicket">
+
+                        No disponible
+
                     </strong>
 
                 </div>
 
                 <div class="profile-row">
 
-                    <span>Fecha de creación</span>
+                    <span>
+                        Fecha de creación
+                    </span>
 
-                    <strong>
-                        30 Nov 2026
+                    <strong id="fechaTicket">
+
+                        Cargando...
+
                     </strong>
 
                 </div>
@@ -186,10 +215,11 @@
 
             </div>
 
-            <div class="profile-card">
+            <div
+                class="profile-card"
+                id="descripcionTicket">
 
-                No puedo conectarme a la VPN desde mi equipo.
-                He intentado reiniciar el cliente pero continúa el error.
+                Cargando...
 
             </div>
 
@@ -207,27 +237,15 @@
 
             </div>
 
-            <div class="comment-message">
+            <div id="contenedorComentarios">
 
-                <strong>
-                    Usuario
-                </strong>
+                <div class="comment-message">
 
-                <p>
-                    No puedo conectarme a la VPN.
-                </p>
+                    <strong>
+                        Sin comentarios
+                    </strong>
 
-            </div>
-
-            <div class="comment-message support">
-
-                <strong>
-                    Técnico
-                </strong>
-
-                <p>
-                    Estamos analizando la configuración de acceso.
-                </p>
+                </div>
 
             </div>
 
@@ -238,19 +256,25 @@
                 </label>
 
                 <textarea
+                    id="nuevoComentario"
                     rows="4"
                     placeholder="Escribe tu respuesta...">
                 </textarea>
 
                 <div class="buttons-container">
 
-                    <button class="btn-cancelar">
+                    <button
+                        type="button"
+                        class="btn-cancelar">
 
                         Guardar borrador
 
                     </button>
 
-                    <button class="btn-crear">
+                    <button
+                        type="button"
+                        class="btn-crear"
+                        id="btnActualizarTicket">
 
                         Actualizar ticket
 
@@ -266,6 +290,7 @@
 
 </div>
 
-</body>
+<script src="./js/detalle-ticket-tecnico.js"></script>
 
+</body>
 </html>
