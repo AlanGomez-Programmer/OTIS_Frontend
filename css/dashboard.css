@@ -19,35 +19,37 @@ body{
 
 .sidebar{
     width:280px;
-    background:#17346d;
+    background:linear-gradient(180deg, #17346d 0%, #0f4c81 100%);
     color:#e2e8f0;
-    padding:30px 24px;
+    padding:32px 24px;
     display:flex;
     flex-direction:column;
     position:sticky;
     top:0;
     height:100vh;
+    box-shadow:4px 0 20px rgba(23,52,109,0.15);
 }
 
 .logo{
     display:flex;
-    gap:14px;
+    gap:16px;
     align-items:center;
     margin-bottom:40px;
 }
 
 .logo-icon{
-    width:52px;
-    height:52px;
-    background:rgba(255,255,255,0.1);
-    border-radius:14px;
+    width:56px;
+    height:56px;
+    background:rgba(255,255,255,0.15);
+    border-radius:16px;
     display:flex;
     justify-content:center;
     align-items:center;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
 }
 
 .logo h2{
-    font-size:28px;
+    font-size:30px;
     font-weight:700;
     color:#fff;
     letter-spacing:-0.5px;
@@ -55,43 +57,48 @@ body{
 
 .logo p{
     font-size:13px;
-    opacity:0.7;
-    margin-top:2px;
+    opacity:0.8;
+    margin-top:4px;
 }
 
 .menu-title{
     font-size:11px;
     font-weight:600;
-    letter-spacing:1px;
+    letter-spacing:1.5px;
     text-transform:uppercase;
-    margin-bottom:16px;
-    opacity:0.6;
+    margin-bottom:18px;
+    opacity:0.7;
 }
 
 nav{
     display:flex;
     flex-direction:column;
-    gap:6px;
+    gap:4px;
 }
 
 nav a{
     color:#cbd5e1;
     text-decoration:none;
-    padding:14px 18px;
+    padding:14px 20px;
     border-radius:12px;
     font-size:15px;
     font-weight:500;
     transition:all 0.3s ease;
+    display:flex;
+    align-items:center;
+    gap:12px;
 }
 
 nav a:hover{
-    background:rgba(255,255,255,0.1);
+    background:rgba(255,255,255,0.12);
     color:#fff;
+    transform:translateX(4px);
 }
 
 nav a.active{
     background:#10b981;
     color:#fff;
+    box-shadow:0 4px 12px rgba(16,185,129,0.3);
 }
 
 .sidebar-footer{
@@ -126,8 +133,9 @@ nav a.active{
     display:flex;
     justify-content:space-between;
     align-items:center;
-    padding:0 35px;
+    padding:0 40px;
     border-bottom:1px solid #e2e8f0;
+    box-shadow:0 2px 8px rgba(0,0,0,0.04);
 }
 
 .topbar > div{
@@ -136,7 +144,7 @@ nav a.active{
 }
 
 .topbar > div strong{
-    color:#0f172a;
+    color:#17346d;
     font-weight:600;
 }
 
@@ -158,46 +166,51 @@ nav a.active{
 /* PAGE HEADER */
 
 .page-header{
-    padding:35px 35px 25px;
+    padding:40px 40px 30px;
 }
 
 .page-header h1{
-    font-size:44px;
+    font-size:48px;
     color:#17346d;
     font-weight:700;
     letter-spacing:-0.5px;
-    margin-bottom:8px;
+    margin-bottom:10px;
 }
 
 .page-header p{
     color:#64748b;
-    font-size:15px;
+    font-size:16px;
 }
 
 /* CARDS */
 
 .tickets-card{
-    margin:0 35px 35px;
+    margin:0 40px 40px;
     background:#fff;
-    border-radius:20px;
+    border-radius:24px;
     border:1px solid #e2e8f0;
-    box-shadow:0 4px 6px -1px rgba(0,0,0,0.05);
+    box-shadow:0 4px 6px -1px rgba(0,0,0,0.04);
+    transition:box-shadow 0.3s ease;
+}
+
+.tickets-card:hover{
+    box-shadow:0 8px 16px -2px rgba(0,0,0,0.08);
 }
 
 .tickets-header{
-    padding:24px 28px;
+    padding:28px 32px;
     border-bottom:1px solid #e2e8f0;
 }
 
 .tickets-header h2{
     color:#17346d;
-    font-size:22px;
+    font-size:24px;
     font-weight:600;
 }
 
 .tickets-header p{
     color:#64748b;
-    font-size:14px;
+    font-size:15px;
 }
 
 /* BUTTONS */
@@ -206,30 +219,32 @@ nav a.active{
     background:#17346d;
     color:#fff;
     text-decoration:none;
-    padding:12px 24px;
-    border-radius:12px;
+    padding:14px 28px;
+    border-radius:14px;
     font-weight:600;
-    font-size:14px;
+    font-size:15px;
     display:inline-flex;
     align-items:center;
     justify-content:center;
-    gap:8px;
+    gap:10px;
     border:none;
     cursor:pointer;
     transition:all 0.3s ease;
+    box-shadow:0 4px 12px rgba(23,52,109,0.2);
 }
 
 .create-button:hover, .team-button:hover, .assign-btn:hover, .btn-crear:hover{
     background:#0f4c81;
     transform:translateY(-2px);
+    box-shadow:0 6px 16px rgba(16,185,129,0.3);
 }
 
 .btn-cancelar{
     border:1px solid #cbd5e1;
     background:#fff;
     color:#64748b;
-    padding:12px 20px;
-    border-radius:12px;
+    padding:14px 24px;
+    border-radius:14px;
     cursor:pointer;
     font-weight:500;
     transition:all 0.3s ease;
@@ -237,18 +252,19 @@ nav a.active{
 
 .btn-cancelar:hover{
     background:#f1f5f9;
+    border-color:#94a3b8;
 }
 
 /* INPUTS */
 
 input, textarea, select{
     width:100%;
-    padding:14px 16px;
+    padding:16px 18px;
     border:2px solid #e2e8f0;
-    border-radius:12px;
-    margin-top:8px;
-    margin-bottom:18px;
-    font-size:14px;
+    border-radius:14px;
+    margin-top:10px;
+    margin-bottom:20px;
+    font-size:15px;
     color:#0f172a;
     transition:all 0.3s ease;
     background:#f8fafc;
@@ -257,7 +273,7 @@ input, textarea, select{
 input:focus, textarea:focus, select:focus{
     border-color:#17346d;
     background:#fff;
-    box-shadow:0 0 0 4px rgba(23,52,109,0.1);
+    box-shadow:0 0 0 4px rgba(23,52,109,0.12);
     outline:none;
 }
 
@@ -266,10 +282,11 @@ input:focus, textarea:focus, select:focus{
 .ticket-row, .admin-ticket{
     display:grid;
     grid-template-columns: 4fr 1.2fr 1.2fr 1fr;
-    gap:20px;
+    gap:24px;
     align-items:center;
-    padding:20px 28px;
+    padding:24px 32px;
     border-bottom:1px solid #e2e8f0;
+    transition:background 0.3s ease;
 }
 
 .ticket-row:hover, .admin-ticket:hover{
@@ -283,15 +300,15 @@ input:focus, textarea:focus, select:focus{
 
 .ticket-info strong{
     display:block;
-    margin-bottom:6px;
+    margin-bottom:8px;
     color:#0f172a;
-    font-size:15px;
+    font-size:16px;
     font-weight:600;
 }
 
 .ticket-info p{
     color:#64748b;
-    font-size:14px;
+    font-size:15px;
 }
 
 /* BADGES */
@@ -301,7 +318,7 @@ input:focus, textarea:focus, select:focus{
 .status-abierto, .status-proceso, .status-cerrado{
     display:inline-block;
     text-align:center;
-    padding:8px 16px;
+    padding:8px 18px;
     border-radius:50px;
     font-size:12px;
     font-weight:600;
@@ -348,6 +365,7 @@ input:focus, textarea:focus, select:focus{
     text-decoration:none;
     color:#17346d;
     font-weight:600;
+    font-size:15px;
     transition:color 0.3s ease;
 }
 
