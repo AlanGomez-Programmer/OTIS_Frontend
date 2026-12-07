@@ -40,7 +40,7 @@ document.getElementById("login").addEventListener("submit", async (e)=> {
         } else if (data.rol === "Usuario") {
             mostrarAlerta("¡Bienvenido!", "aceptado");
             setTimeout(()=>{
-                window.location.href = "dashboard-usuario.html"
+                window.location.href = "views/user/dashboard-usuario.html"
             }, 3000);
         } else {
             mostrarError("¡Correo o contraseña inválida!")

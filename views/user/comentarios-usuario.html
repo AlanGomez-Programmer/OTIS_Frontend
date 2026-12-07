@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Comentarios | OTIS</title>
+
+    <link rel="stylesheet" href="../../css/dashboard.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-icon">
+                🎫
+            </div>
+
+            <div>
+                <h2>OTIS</h2>
+                <p>Mesa de Ayuda Tecnológica</p>
+            </div>
+
+        </div>
+
+        <div class="menu-title">
+            ÁREA DE USUARIO
+        </div>
+
+        <nav>
+
+            <a href="dashboard-usuario.html">
+                Inicio
+            </a>
+
+            <a href="mis-tickets.html">
+                Mis solicitudes
+            </a>
+
+            <a href="crear-ticket.html">
+                Crear ticket
+            </a>
+
+            <a class="active" href="comentarios-usuario.html">
+                Comentarios
+            </a>
+
+            <a href="perfil-usuario.html">
+                Perfil
+            </a>
+
+            <a href="../../Login.html" id="cerrarSesion">
+                Cerrar sesión
+            </a>
+
+        </nav>
+
+        <div class="sidebar-footer">
+
+            <strong>
+                Portal de soporte
+            </strong>
+
+            <p>
+                Área de Tecnologías de la Información
+            </p>
+
+        </div>
+
+    </aside>
+
+    <!-- CONTENIDO -->
+
+    <main class="main-content">
+
+        <header class="topbar">
+
+            <div>
+                Portal de soporte /
+                <strong>Comentarios</strong>
+            </div>
+
+            <div class="user-info">
+
+                <strong class="nombreUsuario">
+                </strong>
+
+                <span id="rolUsuario">
+                    Usuario
+                </span>
+
+            </div>
+
+        </header>
+
+        <!-- TÍTULO -->
+
+        <section class="page-header">
+
+            <div>
+
+                <h1>
+                    Comentarios
+                </h1>
+
+                <p>
+                    Consulta y responde los comentarios relacionados con tus tickets.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- COMENTARIOS -->
+
+        <section class="tickets-card">
+
+            <div class="tickets-header">
+
+                <h2>
+                    Mis tickets
+                </h2>
+
+                <p>
+                    Presiona un ticket para ver su conversación y comentar.
+                </p>
+
+            </div>
+
+            <div id="mensaje">
+                <p></p>
+            </div>
+
+            <div id="listaComentarios"></div>
+
+        </section>
+
+    </main>
+
+</div>
+
+    <script src="../../js/api.js"></script>
+    <script src="../../js/auth.js"></script>
+    <script src="../../js/dashboard-usuario.js"></script>
+    <script src="../../js/comentarios.js"></script>
+    <script src="../../js/comentarios-usuario.js"></script>
+
+</body>
+
+</html>

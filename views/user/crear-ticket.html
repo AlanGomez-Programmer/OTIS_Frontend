@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Crear Ticket | OTIS</title>
 
-    <link rel="stylesheet" href="./css/dashboard.css">
+    <link rel="stylesheet" href="../../css/dashboard.css">
 </head>
 
 <body>
@@ -47,15 +47,15 @@
         Crear ticket
     </a>
 
-    <a href="comentarios.html">
+    <a href="comentarios-usuario.html">
         Comentarios
     </a>
 
-    <a href="perfil.html">
+    <a href="perfil-usuario.html">
         Perfil
     </a>
 
-    <a href="index.html">
+    <a href="../../Login.html" id="cerrarSesion">
         Cerrar sesión
     </a>
 
@@ -89,12 +89,10 @@
 
             <div class="user-info">
 
-                <strong id="nombreUsuario">
-                    Usuario
-                </strong>
+                <strong class="nombreUsuario"> </strong>
 
                 <span id="rolUsuario">
-                    Rol
+                    Usuario
                 </span>
 
             </div>
@@ -126,6 +124,12 @@
             <div class="ticket-form">
 
                 <div class="form-card">
+                    
+                    <div class="info">
+                        <p>
+                            
+                        </p>
+                    </div>
 
                     <h2>
                         Datos del ticket
@@ -144,7 +148,10 @@
                     <input
                         type="text"
                         id="titulo"
-                        placeholder="Ej. No puedo conectarme a la VPN">
+                        placeholder="Ej. No puedo conectarme a la VPN"
+                        required
+                    >
+                    <p id="errorTitulo"></p>
 
                     <div class="form-row">
 
@@ -154,26 +161,14 @@
                                 Categoría *
                             </label>
 
-                            <select id="categoria">
+                            <select id="categorias">
 
                                 <option value="">
                                     Selecciona una categoría
                                 </option>
 
-                                <option value="1">
-                                    Software
-                                </option>
-
-                                <option value="2">
-                                    Hardware
-                                </option>
-
-                                <option value="3">
-                                    Redes
-                                </option>
-
                             </select>
-
+                            <p id="errorCategoria"></p>
                         </div>
 
                         <div>
@@ -182,21 +177,14 @@
                                 Prioridad
                             </label>
 
-                            <select id="prioridad">
+                            <select id="prioridades">
 
-                                <option value="1">
-                                    Baja
+                                <option value="">
+                                    Selecciona una categoría
                                 </option>
-
-                                <option value="2">
-                                    Media
-                                </option>
-
-                                <option value="3">
-                                    Alta
-                                </option>
-
+                                
                             </select>
+                            <p id="errorPrioridad"></p>
 
                         </div>
 
@@ -211,7 +199,7 @@
                         rows="6"
                         placeholder="Describe el problema, cuándo empezó y qué intentaste para resolverlo.">
                     </textarea>
-
+                    <p id="errorDescripcion"></p>
 
                     <div class="buttons-container">
 
@@ -274,7 +262,10 @@
 
 </div>
 
-<script src="./js/tickets.js"></script>
+<script src="../../js/api.js"></script>
+<script src="../../js/auth.js"></script>
+<script src="../../js/dashboard-usuario.js"></script>
+<script src="../../js/tickets-usuario.js"></script>
 
 </body>
 </html>

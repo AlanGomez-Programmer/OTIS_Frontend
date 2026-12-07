@@ -73,7 +73,7 @@ async function crearTicket(idUsuario, ticket, token) {
     }
 }
 
-async function listarTicketsUsuario(token, idUsuario){
+async function listaTicketsUsuario(token, idUsuario){
     try{
         const response = await fetch(`${URL_API}/tickets/${idUsuario}`, {
             method: "GET",
@@ -85,12 +85,116 @@ async function listarTicketsUsuario(token, idUsuario){
         const tickets = await response.json();
 
         if (!response.ok){
-            mostrarAlertaListaTicket(response.message, "error")
+            mostrarAlertaListaTicket(tickets.message, "error")
             return null;
         }
         return tickets;
     } catch(error){
-
+        console.log(error)
     }
+}
 
+async function listaUsuarioTicket(token, ticketId){
+    try{
+        const response = await fetch(`${URL_API}/tickets/${ticketId}/lista`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        });
+        const usuario = await response.json();
+        if (!response.ok){
+            mostrarAlertaListaTicket(usuario.message, "error")
+            return null;
+        }
+        return usuario;
+    } catch(error){
+        console.log(error)
+    }
+}
+
+async function listaEstados(token){
+    try{
+        const response = await fetch(`${URL_API}/estados`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        });
+
+        if (!response.ok) {
+            console.log("No se pudo acceder a los estados");
+            return [];
+        }
+        return await response.json();
+    } catch(error){
+        console.log(error);
+        return [];
+    }
+}
+
+async function listaComentariosTicket(token, idTicket){
+    try{
+        const response = await fetch(`${URL_API}/comentarios/ticket/${idTicket}`, {
+            method: "GET",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        });
+
+        const comentarios = await response.json();
+
+        if (!response.ok){
+            console.log(comentarios.message);
+            return null;
+        }
+        return comentarios;
+    } catch(error){
+        console.log(error);
+        return null;
+    }
+}
+
+async function crearComentario(comentario, token){
+    try{
+        const response = await fetch(`${URL_API}/comentarios`, {
+            method: "POST",
+            headers: {
+                "Authorization": "Bearer " + token,
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify(comentario)
+        });
+
+        const respuesta = await response.json();
+
+        if (!response.ok){
+            return { error: respuesta.message ?? "No se pudo enviar el comentario" };
+        }
+        return respuesta;
+    } catch(error){
+        console.log(error);
+        return { error: "Error al conectar con el servidor" };
+    }
+}
+
+async function cambiarEstadoTicket(token, ticketId, usuarioId, estadoId){
+    try{
+        const response = await fetch(`${URL_API}/tickets/${ticketId}/${usuarioId}/estado/${estadoId}`, {
+            method: "PATCH",
+            headers: {
+                "Authorization": "Bearer " + token
+            }
+        });
+
+        const respuesta = await response.json();
+
+        if (!response.ok){
+            return { error: respuesta.message ?? "No se pudo cambiar el estado" };
+        }
+        return respuesta;
+    } catch(error){
+        console.log(error);
+        return { error: "Error al conectar con el servidor" };
+    }
 }

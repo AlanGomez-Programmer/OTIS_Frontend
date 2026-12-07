@@ -11,7 +11,10 @@ function guardarSesion(data){
 
 function cerrarSesion(){
     localStorage.clear();
-    window.location.href = "login.html"
+    const rutaLogin = window.location.pathname.includes("/views/user/")
+        ? "../../Login.html"
+        : "Login.html";
+    window.location.href = rutaLogin;
 }
 
 function sesionValida(){
@@ -30,6 +33,9 @@ function validarVentanaUsuario(rol, rolPermitido){
     if (rol === rolPermitido){
         console.log("Acceso permitido");
     } else {
-        window.location.href = "Login.html";
+        const rutaLogin = window.location.pathname.includes("/views/user/")
+            ? "../../Login.html"
+            : "Login.html";
+        window.location.href = rutaLogin;
     }
 }
