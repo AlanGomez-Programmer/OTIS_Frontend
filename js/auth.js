@@ -19,3 +19,17 @@ function sesionValida(){
     const venceEn = Number(localStorage.getItem("venceEn"));
     return token && Date.now() < venceEn;
 }
+
+function protegerPagina(){
+    if(!sesionValida()){
+        cerrarSesion();
+    }
+}
+
+function validarVentanaUsuario(rol, rolPermitido){
+    if (rol === rolPermitido){
+        console.log("Acceso permitido");
+    } else {
+        window.location.href = "Login.html";
+    }
+}
