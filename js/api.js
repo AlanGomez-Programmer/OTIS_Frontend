@@ -1,4 +1,5 @@
-const URL_API = "http://localhost:8080"
+// URL del API configurada en config.js para GitHub Pages + backend local en red
+const URL_API = window.URL_API || "http://localhost:8080";
 
 async function buscarDatos(correo, token){
     try{
