@@ -134,3 +134,76 @@ function mostrarTickets(tickets) {
 }
 
 function filtrarTickets() {
+
+    const texto =
+        document
+            .getElementById(
+                "buscarTicket"
+            )
+            .value
+            .toLowerCase();
+
+    const estado =
+        document
+            .getElementById(
+                "filtroEstado"
+            )
+            .value;
+
+    const prioridad =
+        document
+            .getElementById(
+                "filtroPrioridad"
+            )
+            .value;
+
+    const resultado =
+        ticketsOriginales.filter(
+            ticket => {
+
+                const coincideTexto =
+
+                    ticket.titulo
+                        .toLowerCase()
+                        .includes(texto)
+
+                    ||
+
+                    String(
+                        ticket.id
+                    ).includes(texto);
+
+                const coincideEstado =
+
+                    estado === ""
+
+                    ||
+
+                    ticket.estadoTicket?.nombre
+                        === estado;
+
+                const coincidePrioridad =
+
+                    prioridad === ""
+
+                    ||
+
+                    ticket.prioridad?.nombre
+                        === prioridad;
+
+                return (
+                    coincideTexto
+                    &&
+                    coincideEstado
+                    &&
+                    coincidePrioridad
+                );
+
+            }
+        );
+
+    mostrarTickets(
+        resultado
+    );
+
+}
