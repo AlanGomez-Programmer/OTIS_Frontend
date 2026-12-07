@@ -14,287 +14,301 @@
 
 <body>
 
-<div class="dashboard">
+    <div class="dashboard">
 
-    <aside class="sidebar">
+        <aside class="sidebar">
 
-        <div class="logo">
+            <div class="logo">
 
-            <div class="logo-icon">
-                🎫
-            </div>
+                <div class="logo-icon">
+                    🎫
+                </div>
 
-            <div>
-                <h2>OTIS</h2>
-                <p>Mesa de Ayuda Tecnológica</p>
-            </div>
-
-        </div>
-
-        <div class="menu-title">
-            ADMINISTRACIÓN
-        </div>
-
-        <nav>
-
-            <a href="dashboard-admin.html">
-                Inicio
-            </a>
-
-            <a href="tickets-admin.html">
-                Tickets
-            </a>
-
-            <a href="equipo-tecnico.html">
-                Equipo técnico
-            </a>
-
-            <a class="active" href="reportes.html">
-                Reportes
-            </a>
-
-            <a href="configuracion.html">
-                Configuración
-            </a>
-
-            <a href="index.html">
-                Cerrar sesión
-            </a>
-
-        </nav>
-
-    </aside>
-
-    <main class="main-content">
-
-        <header class="topbar">
-
-            <div>
-
-                Administración /
-                <strong>Reportes</strong>
+                <div>
+                    <h2>OTIS</h2>
+                    <p>Mesa de Ayuda Tecnológica</p>
+                </div>
 
             </div>
 
-            <div class="user-info">
-
-                <strong class="rolUsuario">
-                
-                </strong>
-
-                <span id="rolUsuario">
-                    Administrador
-                </span>
-
+            <div class="menu-title">
+                ADMINISTRACIÓN
             </div>
 
-        </header>
+            <nav>
 
-        <section class="page-header">
+                <a href="dashboard-admin.html">
+                    Inicio
+                </a>
 
-            <div>
+                <a href="tickets-admin.html">
+                    Tickets
+                </a>
 
-                <h1>
+                <a href="equipo-tecnico.html">
+                    Equipo técnico
+                </a>
+
+                <a class="active" href="reportes.html">
                     Reportes
-                </h1>
+                </a>
 
-                <p>
-                    Indicadores generales del sistema OTIS.
-                </p>
+                <a href="configuracion.html">
+                    Configuración
+                </a>
 
-            </div>
+                <a href="index.html">
+                    Cerrar sesión
+                </a>
 
-        </section>
+            </nav>
 
-        <!-- RESUMEN -->
+        </aside>
 
-        <section class="tickets-card">
+        <main class="main-content">
 
-            <div class="tickets-header">
+            <header class="topbar">
 
-                <h2>
-                    Resumen General
-                </h2>
+                <div>
 
-            </div>
-
-            <div class="profile-card">
-
-                <div class="profile-row">
-
-                    <span>
-                        Tickets Totales
-                    </span>
-
-                    <strong id="cantidadTickets">
-                        
-                    </strong>
+                    Administración /
+                    <strong>Reportes</strong>
 
                 </div>
 
-                <div class="profile-row">
+                <div class="user-info">
 
-                    <span>
-                        Tickets Cerrados
-                    </span>
+                    <strong class="rolUsuario">
 
-                    <strong id="cantidadTicketsCerrados">
-                        
                     </strong>
+
+                    <span id="rolUsuario">
+                        Administrador
+                    </span>
 
                 </div>
 
-                <div class="profile-row">
+            </header>
 
-                    <span>
-                        Tickets En Proceso
-                    </span>
+            <section class="page-header">
 
-                    <strong id="cantidadTicketsEnProceso">
-                        
-                    </strong>
+                <div>
 
-                </div>
+                    <h1>
+                        Reportes
+                    </h1>
 
-                <div class="profile-row">
-
-                    <span>
-                        Tickets Abiertos
-                    </span>
-
-                    <strong id="cantidadTicketsAbiertos">
-                        
-                    </strong>
+                    <p>
+                        Indicadores generales del sistema OTIS.
+                    </p>
 
                 </div>
 
-            </div>
+            </section>
 
-        </section>
+            <!-- RESUMEN -->
 
-        <!-- CATEGORÍAS -->
+            <section class="tickets-card">
 
-        <section class="tickets-card">
+                <div class="tickets-header">
 
-            <div class="tickets-header">
-
-                <h2>
-                    Tickets por Categoría
-                </h2>
-
-            </div>
-
-            <div class="profile-card">
-
-                <div class="profile-row">
-
-                    <span>
-                        Redes
-                    </span>
-
-                    <strong>
-                        42
-                    </strong>
+                    <h2>
+                        Resumen General
+                    </h2>
 
                 </div>
 
-                <div class="profile-row">
+                <div class="profile-card">
 
-                    <span>
-                        Software
-                    </span>
+                    <div class="profile-row">
 
-                    <strong>
-                        38
-                    </strong>
+                        <span>
+                            Tickets Totales
+                        </span>
 
-                </div>
+                        <strong id="cantidadTickets">
 
-                <div class="profile-row">
+                        </strong>
 
-                    <span>
-                        Hardware
-                    </span>
+                    </div>
 
-                    <strong>
-                        27
-                    </strong>
+                    <div class="profile-row">
 
-                </div>
+                        <span>
+                            Tickets Cerrados
+                        </span>
 
-                <div class="profile-row">
+                        <strong id="cantidadTicketsCerrados">
 
-                    <span>
-                        Correo y Cuentas
-                    </span>
+                        </strong>
 
-                    <strong>
-                        17
-                    </strong>
+                    </div>
 
-                </div>
+                    <div class="profile-row">
 
-            </div>
+                        <span>
+                            Tickets En Proceso
+                        </span>
 
-        </section>
+                        <strong id="cantidadTicketsEnProceso">
 
-        <!-- RENDIMIENTO -->
+                        </strong>
 
-        <section class="tickets-card">
+                    </div>
 
-            <div class="tickets-header">
+                    <div class="profile-row">
 
-                <h2>
-                    Rendimiento del Equipo
-                </h2>
+                        <span>
+                            Tickets Abiertos
+                        </span>
 
-            </div>
+                        <strong id="cantidadTicketsAbiertos">
 
-            <div class="profile-card">
+                        </strong>
 
-                <div class="profile-row">
+                    </div>
 
-                    <span>
-                        Carlos Pérez
-                    </span>
+                    <div class="profile-row">
 
-                    <strong>
-                        34 tickets resueltos
-                    </strong>
+                        <span>
+                            Tickets Asignados
+                        </span>
 
-                </div>
+                        <strong id="cantidadTicketsAsignados">
 
-                <div class="profile-row">
+                        </strong>
 
-                    <span>
-                        Lucía Torres
-                    </span>
+                    </div>
 
-                    <strong>
-                        28 tickets resueltos
-                    </strong>
+
 
                 </div>
 
-                <div class="profile-row">
+            </section>
 
-                    <span>
-                        Andrea Ruiz
-                    </span>
+            <!-- CATEGORÍAS -->
 
-                    <strong>
-                        19 tickets resueltos
-                    </strong>
+            <section class="tickets-card">
+
+                <div class="tickets-header">
+
+                    <h2>
+                        Tickets por Categoría
+                    </h2>
 
                 </div>
 
-            </div>
+                <div class="profile-card">
 
-        </section>
+                    <div class="profile-row">
 
-    </main>
+                        <span>
+                            Redes
+                        </span>
 
-</div>
+                        <strong>
+                            42
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>
+                            Software
+                        </span>
+
+                        <strong>
+                            38
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>
+                            Hardware
+                        </span>
+
+                        <strong>
+                            27
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>
+                            Correo y Cuentas
+                        </span>
+
+                        <strong>
+                            17
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- RENDIMIENTO -->
+
+            <section class="tickets-card">
+
+                <div class="tickets-header">
+
+                    <h2>
+                        Rendimiento del Equipo
+                    </h2>
+
+                </div>
+
+                <div class="profile-card">
+
+                    <div class="profile-row">
+
+                        <span>
+                            Carlos Pérez
+                        </span>
+
+                        <strong>
+                            34 tickets resueltos
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>
+                            Lucía Torres
+                        </span>
+
+                        <strong>
+                            28 tickets resueltos
+                        </strong>
+
+                    </div>
+
+                    <div class="profile-row">
+
+                        <span>
+                            Andrea Ruiz
+                        </span>
+
+                        <strong>
+                            19 tickets resueltos
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
 
 </body>
 <script src="./js/auth.js"></script>
