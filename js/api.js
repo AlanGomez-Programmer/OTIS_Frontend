@@ -138,3 +138,25 @@ async function listaTicketsCerrados(token) {
 
     }
 }
+
+async function listaTicketsEnProceso(token) {
+    try{
+        const response = await fetch(`${URL_API}/tickets/en_proceso`,
+            {
+                method: "GET",
+                headers: {
+                    "Authorization": "Bearer " + token
+                }
+            })
+
+            const tickets = await response.json();
+
+            if (!response.ok){
+                mostrarAlertaListaTicket(response.message, "error")
+                return null;
+            }
+            return tickets;
+    } catch(error){
+
+    }
+}
