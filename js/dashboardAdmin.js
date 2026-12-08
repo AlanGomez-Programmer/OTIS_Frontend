@@ -4,6 +4,15 @@ document.addEventListener("DOMContentLoaded", async () => {
     const rol = localStorage.getItem("rol");
     validarVentanaUsuario(rol, "Admin");
 
+
+    const cerrarSesionBtn = document.querySelector("#cerrarSesion");
+    if (cerrarSesionBtn) {
+        cerrarSesionBtn.addEventListener("click", (e)=>{
+            e.preventDefault();
+            cerrarSesion();
+        })
+    }
+
     const correo = localStorage.getItem("email");
     const token = localStorage.getItem("token");
 

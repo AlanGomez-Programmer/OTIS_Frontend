@@ -425,52 +425,6 @@ async function cambiarEstadoTicket(idTicket, idUsuario, idEstado, token) {
     }
 }
 
-async function listaComentariosTicket(token, idTicket) {
-    try{
-        const response = await fetch(`${URL_API}/comentarios/ticket/${idTicket}`,
-            {
-                method: "GET",
-                headers: {
-                    "Authorization": "Bearer " + token
-                }
-            })
-
-            const comentarios = await response.json();
-
-            if (!response.ok){
-                console.log(comentarios.message);
-                return null;
-            }
-            return comentarios;
-    } catch(error){
-        console.log(error);
-    }
-}
-
-async function crearComentario(comentario, token) {
-    try{
-        const response = await fetch(`${URL_API}/comentarios`,
-            {
-                method: "POST",
-                headers: {
-                    "Authorization": "Bearer " + token,
-                    "Content-Type": "application/json"
-                },
-                body: JSON.stringify(comentario)
-            })
-
-            const respuesta = await response.json();
-
-            if (!response.ok){
-                return { error: respuesta.message };
-            }
-            return respuesta;
-    } catch(error){
-        console.log(error);
-    }
-}
-
-// ================= Funciones del área de usuario =================
 
 async function listaUsuarioTicket(token, ticketId){
     try{
@@ -548,27 +502,6 @@ async function crearComentario(comentario, token){
 
         if (!response.ok){
             return { error: respuesta.message ?? "No se pudo enviar el comentario" };
-        }
-        return respuesta;
-    } catch(error){
-        console.log(error);
-        return { error: "Error al conectar con el servidor" };
-    }
-}
-
-async function cambiarEstadoTicket(token, ticketId, usuarioId, estadoId){
-    try{
-        const response = await fetch(`${URL_API}/tickets/${ticketId}/${usuarioId}/estado/${estadoId}`, {
-            method: "PATCH",
-            headers: {
-                "Authorization": "Bearer " + token
-            }
-        });
-
-        const respuesta = await response.json();
-
-        if (!response.ok){
-            return { error: respuesta.message ?? "No se pudo cambiar el estado" };
         }
         return respuesta;
     } catch(error){

@@ -1132,3 +1132,31 @@ select:focus {
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* ================= DETALLE TICKET ADMIN ================= */
+/* .profile-row span pinta todo de gris; aquí cada etiqueta recupera su color */
+.profile-row span.priority-ALTA { color: #B91C1C; }
+.profile-row span.priority-CRITICA { color: #FFFFFF; }
+.profile-row span.priority-MEDIA { color: #B45309; }
+.profile-row span.priority-BAJA { color: #4B5563; }
+.profile-row span.status-ABIERTA { color: #1D4ED8; }
+.profile-row span.status-ASIGNADA { color: #6D28D9; }
+.profile-row span.status-EN_PROCESO { color: #B45309; }
+.profile-row span.status-RESUELTA { color: #047857; }
+.profile-row span.status-CERRADA { color: #4B5563; }
+
+.tecnico-asignado {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+#filaReabrir span {
+    max-width: 60%;
+}
+
+#alertaEstado,
+#alertaAsignacion {
+    margin-top: 14px;
+}
