@@ -129,31 +129,31 @@
                         Estado
                     </span>
 
-                    <select id="estadoTicket">
-
-                        <option value="1">
-                            Abierta
-                        </option>
-
-                        <option value="2">
-                            Asignada
-                        </option>
-
-                        <option value="3">
-                            En proceso
-                        </option>
-
-                        <option value="4">
-                            Resuelta
-                        </option>
-
-                        <option value="5">
-                            Cerrada
-                        </option>
-
-                    </select>
+                    <span id="estadoTicket" class="etiqueta">
+                        Cargando...
+                    </span>
 
                 </div>
+
+                <!-- Solo se muestra si el ticket está RESUELTA o CERRADA -->
+                <div class="profile-row" id="filaReabrir" style="display: none;">
+
+                    <span>
+                        El ticket vuelve a ABIERTA para atenderlo o reasignarlo de nuevo
+                    </span>
+
+                    <button
+                        type="button"
+                        class="btn-cancelar"
+                        id="btnReabrir">
+
+                        Reabrir ticket
+
+                    </button>
+
+                </div>
+
+                <p class="comentario-alerta" id="alertaEstado"></p>
 
                 <div class="profile-row">
 
@@ -249,7 +249,7 @@
                     Asignación
                 </h2>
 
-                <p>
+                <p id="textoAsignacion">
                     Asigna el ticket a un técnico del equipo.
                 </p>
 
@@ -257,34 +257,75 @@
 
             <div class="profile-card">
 
-                <div class="profile-row">
+                <!-- Técnico actual: solo si el ticket ya tiene uno -->
+                <div class="profile-row" id="filaTecnicoAsignado" style="display: none;">
 
                     <span>
-                        Técnico
+                        Técnico asignado
                     </span>
 
-                    <select id="tecnicoSelect">
+                    <div class="tecnico-asignado">
 
-                        <option value="">
-                            Selecciona un técnico
-                        </option>
+                        <strong id="tecnicoAsignado"></strong>
 
-                    </select>
+                        <button
+                            type="button"
+                            class="btn-cancelar"
+                            id="btnReasignar">
+
+                            Reasignar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Lista de técnicos: para asignar o al presionar Reasignar -->
+                <div id="bloqueSeleccion" style="display: none;">
+
+                    <div class="profile-row">
+
+                        <span id="etiquetaSelect">
+                            Técnico
+                        </span>
+
+                        <select id="tecnicoSelect">
+
+                            <option value="">
+                                Selecciona un técnico
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <div class="buttons-container">
+
+                        <button
+                            type="button"
+                            class="btn-cancelar"
+                            id="btnCancelarReasignar"
+                            style="display: none;">
+
+                            Cancelar
+
+                        </button>
+
+                        <button
+                            type="button"
+                            class="assign-btn"
+                            id="btnAsignarTecnico">
+
+                            Asignar ticket
+
+                        </button>
+
+                    </div>
 
                 </div>
 
-                <div class="profile-row">
-
-                    <button
-                        type="button"
-                        class="assign-btn"
-                        id="btnAsignarTecnico">
-
-                        Asignar ticket
-
-                    </button>
-
-                </div>
+                <p class="comentario-alerta" id="alertaAsignacion"></p>
 
             </div>
 
@@ -338,7 +379,7 @@
 
 <script src="./js/auth.js"></script>
 <script src="./js/api.js"></script>
-<script src="./js/dashboArdAdmin.js"></script>
+<script src="./js/dashboardAdmin.js"></script>
 <script src="./js/comentarios.js"></script>
 <script src="./js/detalleTicketAdmin.js"></script>
 

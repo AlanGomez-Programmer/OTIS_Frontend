@@ -12,8 +12,8 @@ function guardarSesion(data){
 function cerrarSesion(){
     localStorage.clear();
     const rutaLogin = window.location.pathname.includes("/views/user/")
-        ? "../../Login.html"
-        : "Login.html";
+        ? "../../login.html"
+        : "login.html";
     window.location.href = rutaLogin;
 }
 

@@ -30,17 +30,23 @@ function mostrarTickets(tickets) {
 
     const contenedor = document.querySelector("#contenedorTickets");
 
-    contenedor.innerHTML = "";
+    contenedor.textContent = "";
 
     if (tickets.length === 0) {
 
-        contenedor.innerHTML = `
-            <div class="ticket-row">
-                <div class="ticket-info">
-                    <strong>No hay tickets</strong>
-                </div>
-            </div>
-        `;
+        const contenedorMensajeError = document.createElement("div");
+        contenedorMensajeError.classList("ticket-row");
+
+        const contenedorInfo = document.createElement("div");
+        contenedorInfo.classLis.add("ticket-info");
+
+        const mensaje = document.createElement("strong");
+
+        mensaje.textContent = "No hay tickets";
+
+        contenedorInfo.appendChild(mensaje);
+        contenedorMensajeError.appendChild(contenedorInfo);
+        contenedor.appendChild(contenedorMensajeError)
 
         return;
     }
@@ -54,24 +60,31 @@ function mostrarTickets(tickets) {
         const claseEstado = claseEstadoTicket(estado);
         const textoBoton = estado === "ABIERTA" ? "Asignar" : "Gestionar";
 
-        fila.innerHTML = `
-            <div class="ticket-info">
-                <strong>${ticket.titulo}</strong>
-                <p>
-                    OT-${ticket.id} · ${ticket.categoria?.nombre || "N/D"} · ${formatearFecha(ticket.fechaCreacion)}
-                </p>
-            </div>
-            <span class="${clasePrioridadTicket(ticket.prioridad?.nombre)}">
-                ${ticket.prioridad?.nombre || "N/D"}
-            </span>
-            <span class="${claseEstado}">
-                ${nombreEstado(estado)}
-            </span>
-            <a href="detalle-ticket-admin.html?id=${ticket.id}">
-                ${textoBoton} →
-            </a>
-        `;
+        const contenedorInfo = document.createElement("div");
+        contenedorInfo.classList.add("ticket-info");
 
+        const titulo = document.createElement("strong");
+        const descripcion = document.createElement("p")
+
+        titulo.textContent = `${ticket.titulo}`;
+        descripcion.textContent = ` OT-${ticket.id} · ${ticket.categoria?.nombre || "N/D"} · ${formatearFecha(ticket.fechaCreacion)}`
+
+        const prioridad = document.createElement("span");
+        prioridad.classList.add(`${clasePrioridadTicket(ticket.prioridad?.nombre)}`)
+        
+        const estadoTicket = document.createElement("span");
+        estadoTicket.classList.add(`${claseEstado}`)
+
+        prioridad.textContent = `${ticket.prioridad?.nombre || "N/D"}`;
+        estadoTicket.textContent = `${nombreEstado(estado)}`;
+
+        const linkTicketInfo = document.createElement("a");
+        linkTicketInfo.href = `detalle-ticket-admin.html?id=${ticket.id}`;
+
+        linkTicketInfo.textContent = `${textoBoton} →`;
+        
+        contenedorInfo.append(titulo, descripcion);
+        fila.append(contenedorInfo, prioridad, estadoTicket, linkTicketInfo);
         contenedor.appendChild(fila);
 
     });
